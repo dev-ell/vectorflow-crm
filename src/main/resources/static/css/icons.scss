@@ -1,0 +1,471 @@
+@import "variables";
+
+@font-face {
+  font-family: '#{$icomoon-font-family}';
+  src: url('#{$icomoon-font-path}/#{$icomoon-font-family}.eot?2im8m3');
+  src: url('#{$icomoon-font-path}/#{$icomoon-font-family}.eot?2im8m3#iefix') format('embedded-opentype'),
+  url('#{$icomoon-font-path}/#{$icomoon-font-family}.ttf?2im8m3') format('truetype'),
+  url('#{$icomoon-font-path}/#{$icomoon-font-family}.woff?2im8m3') format('woff'),
+  url('#{$icomoon-font-path}/#{$icomoon-font-family}.svg?2im8m3##{$icomoon-font-family}') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+i {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: '#{$icomoon-font-family}' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.zc-icon-01 {
+  &:before {
+    content: $zc-icon-01;
+  }
+}
+
+.zc-icon-02 {
+  &:before {
+    content: $zc-icon-02;
+  }
+}
+
+.zc-icon-03 {
+  &:before {
+    content: $zc-icon-03;
+  }
+}
+
+.zc-icon-04 {
+  &:before {
+    content: $zc-icon-04;
+  }
+}
+
+.zc-icon-05 {
+  &:before {
+    content: $zc-icon-05;
+  }
+}
+
+.zc-icon-06 {
+  &:before {
+    content: $zc-icon-06;
+  }
+}
+
+.zc-icon-zc-07 {
+  &:before {
+    content: $zc-icon-zc-07;
+  }
+}
+
+.zc-icon-08 {
+  &:before {
+    content: $zc-icon-08;
+  }
+}
+
+.zc-icon-09 {
+  &:before {
+    content: $zc-icon-09;
+  }
+}
+
+.zc-icon-10 {
+  &:before {
+    content: $zc-icon-10;
+  }
+}
+
+.zc-icon-11 .path1 {
+  &:before {
+    content: $zc-icon-11-path1;
+    color: rgb(15, 20, 37);
+  }
+}
+
+.zc-icon-11 .path2 {
+  &:before {
+    content: $zc-icon-11-path2;
+    margin-left: -1em;
+    color: rgb(15, 20, 37);
+  }
+}
+
+.zc-icon-11 .path3 {
+  &:before {
+    content: $zc-icon-11-path3;
+    margin-left: -1em;
+    color: rgb(41, 45, 50);
+  }
+}
+
+.zc-icon-12 {
+  &:before {
+    content: $zc-icon-12;
+  }
+}
+
+.zc-icon-13 {
+  &:before {
+    content: $zc-icon-13;
+  }
+}
+
+.zc-icon-14 {
+  &:before {
+    content: $zc-icon-14;
+  }
+}
+
+.zc-icon-15 {
+  &:before {
+    content: $zc-icon-15;
+  }
+}
+
+.zc-icon-grid-5 {
+  &:before {
+    content: $zc-icon-grid-5;
+  }
+}
+
+.zc-icon-17 {
+  &:before {
+    content: $zc-icon-17;
+  }
+}
+
+.zc-icon-18 {
+  &:before {
+    content: $zc-icon-18;
+  }
+}
+
+.zc-icon-19 {
+  &:before {
+    content: $zc-icon-19;
+  }
+}
+
+.zc-icon-20 {
+  &:before {
+    content: $zc-icon-20;
+  }
+}
+
+.zc-icon-21 {
+  &:before {
+    content: $zc-icon-21;
+  }
+}
+
+.zc-icon-22 {
+  &:before {
+    content: $zc-icon-22;
+  }
+}
+
+.zc-icon-23 {
+  &:before {
+    content: $zc-icon-23;
+  }
+}
+
+.zc-icon-24 {
+  &:before {
+    content: $zc-icon-24;
+  }
+}
+
+.zc-icon-25 {
+  &:before {
+    content: $zc-icon-25;
+  }
+}
+
+.zc-icon-26 {
+  &:before {
+    content: $zc-icon-26;
+  }
+}
+
+.zc-icon-27 {
+  &:before {
+    content: $zc-icon-27;
+  }
+}
+
+.zc-icon-28 {
+  &:before {
+    content: $zc-icon-28;
+  }
+}
+
+.zc-icon-29 {
+  &:before {
+    content: $zc-icon-29;
+  }
+}
+
+.zc-icon-30 {
+  &:before {
+    content: $zc-icon-30;
+  }
+}
+
+.zc-icon-31 {
+  &:before {
+    content: $zc-icon-31;
+  }
+}
+
+.zc-icon-32 {
+  &:before {
+    content: $zc-icon-32;
+  }
+}
+
+.zc-icon-33 {
+  &:before {
+    content: $zc-icon-33;
+  }
+}
+
+.zc-icon-34 {
+  &:before {
+    content: $zc-icon-34;
+  }
+}
+
+.zc-icon-35 {
+  &:before {
+    content: $zc-icon-35;
+  }
+}
+
+.zc-icon-36 {
+  &:before {
+    content: $zc-icon-36;
+  }
+}
+
+.zc-icon-37 {
+  &:before {
+    content: $zc-icon-37;
+  }
+}
+
+.zc-icon-38 {
+  &:before {
+    content: $zc-icon-38;
+  }
+}
+
+.zc-icon-39 {
+  &:before {
+    content: $zc-icon-39;
+  }
+}
+
+.zc-icon-40 {
+  &:before {
+    content: $zc-icon-40;
+  }
+}
+
+.zc-icon-41 {
+  &:before {
+    content: $zc-icon-41;
+  }
+}
+
+.zc-icon-42 {
+  &:before {
+    content: $zc-icon-42;
+  }
+}
+
+.zc-icon-43 {
+  &:before {
+    content: $zc-icon-43;
+  }
+}
+
+.zc-icon-44 {
+  &:before {
+    content: $zc-icon-44;
+  }
+}
+
+.zc-icon-45 {
+  &:before {
+    content: $zc-icon-45;
+  }
+}
+
+.zc-icon-46 {
+  &:before {
+    content: $zc-icon-46;
+  }
+}
+
+.zc-icon-47 {
+  &:before {
+    content: $zc-icon-47;
+  }
+}
+
+.zc-icon-48 {
+  &:before {
+    content: $zc-icon-48;
+  }
+}
+
+.zc-icon-49 {
+  &:before {
+    content: $zc-icon-49;
+  }
+}
+
+.zc-icon-50 {
+  &:before {
+    content: $zc-icon-50;
+  }
+}
+
+.zc-icon-51 {
+  &:before {
+    content: $zc-icon-51;
+  }
+}
+
+.zc-icon-52 {
+  &:before {
+    content: $zc-icon-52;
+  }
+}
+
+.zc-icon-53 {
+  &:before {
+    content: $zc-icon-53;
+  }
+}
+
+.zc-icon-54 {
+  &:before {
+    content: $zc-icon-54;
+  }
+}
+
+.zc-icon-55 {
+  &:before {
+    content: $zc-icon-55;
+  }
+}
+
+.zc-icon-56 {
+  &:before {
+    content: $zc-icon-56;
+  }
+}
+
+.zc-icon-57 {
+  &:before {
+    content: $zc-icon-57;
+  }
+}
+
+.zc-icon-58 {
+  &:before {
+    content: $zc-icon-58;
+  }
+}
+
+.zc-icon-59 {
+  &:before {
+    content: $zc-icon-59;
+  }
+}
+
+.zc-icon-60 {
+  &:before {
+    content: $zc-icon-60;
+  }
+}
+
+.zc-icon-61 {
+  &:before {
+    content: $zc-icon-61;
+  }
+}
+
+.zc-icon-62 {
+  &:before {
+    content: $zc-icon-62;
+  }
+}
+
+.zc-icon-63 {
+  &:before {
+    content: $zc-icon-63;
+  }
+}
+
+.zc-icon-64 {
+  &:before {
+    content: $zc-icon-64;
+  }
+}
+
+.zc-icon-65 {
+  &:before {
+    content: $zc-icon-65;
+  }
+}
+
+.zc-icon-66 {
+  &:before {
+    content: $zc-icon-66;
+  }
+}
+
+.zc-icon-67 {
+  &:before {
+    content: $zc-icon-67;
+  }
+}
+
+.zc-icon-68 {
+  &:before {
+    content: $zc-icon-68;
+  }
+}
+
+.zc-icon-69 {
+  &:before {
+    content: $zc-icon-69;
+  }
+}
+
+.zc-icon-70 {
+  &:before {
+    content: $zc-icon-70;
+  }
+}
+
+.zc-icon-71 {
+  &:before {
+    content: $zc-icon-71;
+  }
+}

@@ -1,0 +1,318 @@
+@font-face {
+  font-family: "vectorCRM";
+  src: url("../fonts/icons/vectorCRM.eot?2im8m3");
+  src: url("../fonts/icons/vectorCRM.eot?2im8m3#iefix") format("embedded-opentype"), url("../fonts/icons/vectorCRM.ttf?2im8m3") format("truetype"), url("../fonts/icons/vectorCRM.woff?2im8m3") format("woff"), url("../fonts/icons/vectorCRM.svg?2im8m3#vectorCRM") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+i {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: "vectorCRM" !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.zc-icon-01:before {
+  content: "\e900";
+}
+
+.zc-icon-02:before {
+  content: "\e901";
+}
+
+.zc-icon-03:before {
+  content: "\e902";
+}
+
+.zc-icon-04:before {
+  content: "\e903";
+}
+
+.zc-icon-05:before {
+  content: "\e904";
+}
+
+.zc-icon-06:before {
+  content: "\e905";
+}
+
+.zc-icon-zc-07:before {
+  content: "\e906";
+}
+
+.zc-icon-08:before {
+  content: "\e907";
+}
+
+.zc-icon-09:before {
+  content: "\e908";
+}
+
+.zc-icon-10:before {
+  content: "\e909";
+}
+
+.zc-icon-11 .path1:before {
+  content: "\e90a";
+  color: rgb(15, 20, 37);
+}
+
+.zc-icon-11 .path2:before {
+  content: "\e90b";
+  margin-left: -1em;
+  color: rgb(15, 20, 37);
+}
+
+.zc-icon-11 .path3:before {
+  content: "\e90c";
+  margin-left: -1em;
+  color: rgb(41, 45, 50);
+}
+
+.zc-icon-12:before {
+  content: "\e90d";
+}
+
+.zc-icon-13:before {
+  content: "\e90e";
+}
+
+.zc-icon-14:before {
+  content: "\e90f";
+}
+
+.zc-icon-15:before {
+  content: "\e910";
+}
+
+.zc-icon-grid-5:before {
+  content: "\e911";
+}
+
+.zc-icon-17:before {
+  content: "\e912";
+}
+
+.zc-icon-18:before {
+  content: "\e913";
+}
+
+.zc-icon-19:before {
+  content: "\e914";
+}
+
+.zc-icon-20:before {
+  content: "\e915";
+}
+
+.zc-icon-21:before {
+  content: "\e916";
+}
+
+.zc-icon-22:before {
+  content: "\e917";
+}
+
+.zc-icon-23:before {
+  content: "\e918";
+}
+
+.zc-icon-24:before {
+  content: "\e919";
+}
+
+.zc-icon-25:before {
+  content: "\e91a";
+}
+
+.zc-icon-26:before {
+  content: "\e91b";
+}
+
+.zc-icon-27:before {
+  content: "\e91c";
+}
+
+.zc-icon-28:before {
+  content: "\e91d";
+}
+
+.zc-icon-29:before {
+  content: "\e91e";
+}
+
+.zc-icon-30:before {
+  content: "\e91f";
+}
+
+.zc-icon-31:before {
+  content: "\e920";
+}
+
+.zc-icon-32:before {
+  content: "\e921";
+}
+
+.zc-icon-33:before {
+  content: "\e922";
+}
+
+.zc-icon-34:before {
+  content: "\e923";
+}
+
+.zc-icon-35:before {
+  content: "\e924";
+}
+
+.zc-icon-36:before {
+  content: "\e925";
+}
+
+.zc-icon-37:before {
+  content: "\e926";
+}
+
+.zc-icon-38:before {
+  content: "\e927";
+}
+
+.zc-icon-39:before {
+  content: "\e928";
+}
+
+.zc-icon-40:before {
+  content: "\e929";
+}
+
+.zc-icon-41:before {
+  content: "\e92a";
+}
+
+.zc-icon-42:before {
+  content: "\e92b";
+}
+
+.zc-icon-43:before {
+  content: "\e92c";
+}
+
+.zc-icon-44:before {
+  content: "\e92d";
+}
+
+.zc-icon-45:before {
+  content: "\e92e";
+}
+
+.zc-icon-46:before {
+  content: "\e92f";
+}
+
+.zc-icon-47:before {
+  content: "\e930";
+}
+
+.zc-icon-48:before {
+  content: "\e931";
+}
+
+.zc-icon-49:before {
+  content: "\e932";
+}
+
+.zc-icon-50:before {
+  content: "\e933";
+}
+
+.zc-icon-51:before {
+  content: "\e934";
+}
+
+.zc-icon-52:before {
+  content: "\e935";
+}
+
+.zc-icon-53:before {
+  content: "\e936";
+}
+
+.zc-icon-54:before {
+  content: "\e937";
+}
+
+.zc-icon-55:before {
+  content: "\e938";
+}
+
+.zc-icon-56:before {
+  content: "\e939";
+}
+
+.zc-icon-57:before {
+  content: "\e93a";
+}
+
+.zc-icon-58:before {
+  content: "\e93b";
+}
+
+.zc-icon-59:before {
+  content: "\e93c";
+}
+
+.zc-icon-60:before {
+  content: "\e93d";
+}
+
+.zc-icon-61:before {
+  content: "\e93e";
+}
+
+.zc-icon-62:before {
+  content: "\e93f";
+}
+
+.zc-icon-63:before {
+  content: "\e940";
+}
+
+.zc-icon-64:before {
+  content: "\e941";
+}
+
+.zc-icon-65:before {
+  content: "\e942";
+}
+
+.zc-icon-66:before {
+  content: "\e943";
+}
+
+.zc-icon-67:before {
+  content: "\e944";
+}
+
+.zc-icon-68:before {
+  content: "\e945";
+}
+
+.zc-icon-69:before {
+  content: "\e946";
+}
+
+.zc-icon-70:before {
+  content: "\e947";
+}
+
+.zc-icon-71:before {
+  content: "\e948";
+}/*# sourceMappingURL=icons.css.map */

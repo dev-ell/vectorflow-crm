@@ -1,0 +1,4 @@
+.dragdropwrap .gridster ul{padding: 0px;margin:0px; width: 100%;}
+.dragdropwrap .gridster ul li{list-style: none;padding: 0px; margin: 0px;}
+.dragdropwrap .gridster ul li .box{width: 100%; height: 100%; overflow: hidden;}
+.dragdropwrap .gridster ul li .addbarwrap{margin:0px}

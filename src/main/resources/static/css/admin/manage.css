@@ -1,0 +1,393 @@
+/* admin/manage.css */
+:root {
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --primary-light: rgba(37, 99, 235, 0.05);
+    --secondary: #64748b;
+    --bg-white: #ffffff;
+    --bg-gray-50: #f8f9fa;
+    --border-gray: #eeeeee;
+    --text-dark: #1e293b;
+    --text-gray: #64748b;
+    --success: #10b981;
+    --danger: #ef4444;
+}
+
+
+
+/* Layout Fix: Force content away from fixed sidebar and header */
+.super-admin-main.wrapper-outer,
+.crm-main-wrapper.super-admin-main {
+    padding-left: calc(76px + 2.5rem) !important; /* Exact Sidebar + Inner Padding */
+    padding-top: 2rem !important;
+    min-height: calc(100vh - 2rem);
+    background: #f1f5f9;
+    display: block !important;
+    position: relative;
+    z-index: 1;
+    width: auto !important;
+    margin: 0 !important;
+}
+
+/* Fix for the fixed top bar (pipeline) which was ignoring parent padding */
+.super-admin-main .zc-pipelinetop {
+    padding-left: calc(76px + 2.5rem) !important;
+    left: 0 !important;
+    width: 100% !important;
+    background: #ffffff !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05) !important;
+    z-index: 100 !important;
+}
+
+/* Ensure content is not hidden behind sidebar when small */
+@media screen and (max-width: 991px) {
+    .super-admin-main.wrapper-outer,
+    .crm-main-wrapper.super-admin-main {
+        padding-left: 0 !important;
+        padding-top: 5rem !important;
+    }
+    
+    .super-admin-main .zc-pipelinetop {
+        padding-left: 1.5rem !important;
+    }
+}
+
+.main-inner {
+    padding: 2rem 2.5rem;
+    max-width: 1600px;
+    margin: 0;
+}
+
+.zc-pipeline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 0;
+}
+
+.pipeline-left h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #0f172a;
+    letter-spacing: -0.025em;
+    margin-bottom: 0.25rem;
+}
+
+.pipeline-left p {
+    color: #64748b;
+    font-size: 0.9375rem;
+}
+
+/* Tabs Styling */
+.zc-tabs-wrapper {
+    margin-bottom: 2rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.admin-tabs.nav-tabs {
+    border: none;
+    gap: 2rem;
+}
+
+.admin-tabs .nav-link {
+    border: none;
+    color: #64748b;
+    font-weight: 500;
+    font-size: 0.9375rem;
+    padding: 0.75rem 0;
+    position: relative;
+    background: transparent;
+    transition: all 0.2s ease;
+}
+
+.admin-tabs .nav-link:hover {
+    color: var(--primary);
+}
+
+.admin-tabs .nav-link.active {
+    color: var(--primary);
+    background: transparent;
+}
+
+.admin-tabs .nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: var(--primary);
+    border-radius: 2px;
+    box-shadow: 0 1px 4px rgba(37, 99, 235, 0.3);
+}
+
+/* Button Styling */
+.zc-btn {
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.875rem;
+    padding: 0.625rem 1.25rem;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+}
+
+.zc-btn-primary {
+    background-color: var(--primary);
+    color: #ffffff;
+    box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.1), 0 2px 4px -1px rgba(37, 99, 235, 0.06);
+}
+
+.zc-btn-primary:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.2);
+}
+
+/* Table Styling */
+.zc-table-outer {
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.zc-table-top {
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.zc-tbleft h2 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.zc-multiactisearch .searchbox {
+    position: relative;
+    width: 300px;
+}
+
+.zc-multiactisearch .form-control {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 0.625rem 1rem 0.625rem 2.5rem;
+    border-radius: 10px;
+    font-size: 0.875rem;
+    transition: all 0.2s ease;
+}
+
+.zc-multiactisearch .form-control:focus {
+    background-color: #ffffff;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.zc-multiactisearch .btn-search {
+    position: absolute;
+    left: 0.875rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    padding: 0;
+    color: #94a3b8;
+    z-index: 10;
+}
+
+/* Actual Table Data */
+.hovertable.zc-table {
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.hovertable.zc-table th {
+    background-color: #f8fafc;
+    color: #64748b;
+    font-weight: 600;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 1rem 1.5rem;
+    border-top: none;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.hovertable.zc-table td {
+    padding: 1rem 1.5rem;
+    vertical-align: middle;
+    border-bottom: 1px solid #f1f5f9;
+    color: #475569;
+    font-size: 0.875rem;
+}
+
+.hovertable.zc-table tr:last-child td {
+    border-bottom: none;
+}
+
+.hovertable.zc-table tr:hover {
+    background-color: #f8fafc;
+}
+
+.tdname {
+    display: block;
+}
+
+/* Badges */
+.badge {
+    padding: 0.5em 0.75em;
+    font-weight: 600;
+    font-size: 0.75rem;
+}
+
+.badge-success {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.badge-danger {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+/* NEW SOFT BADGES */
+.badge-soft-success {
+    background: #ecfdf5 !important;
+    color: #10b981 !important;
+    border: 1px solid #d1fae5 !important;
+}
+
+.badge-soft-danger {
+    background: #fef2f2 !important;
+    color: #ef4444 !important;
+    border: 1px solid #fee2e2 !important;
+}
+
+.font-code {
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    background: #f8fafc;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.text-gray {
+    color: #64748b !important;
+}
+
+.text-info {
+    color: var(--primary) !important;
+}
+
+/* Action Dots/Icons */
+.zc-action-dots {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    color: #94a3b8;
+    transition: all 0.2s ease;
+    text-decoration: none !important;
+}
+
+.zc-action-dots:hover {
+    background-color: #f1f5f9;
+}
+
+.zc-action-dots.text-primary:hover {
+    color: var(--primary);
+    background-color: rgba(37, 99, 235, 0.1);
+}
+
+.zc-action-dots.text-danger:hover {
+    color: var(--danger);
+    background-color: rgba(239, 68, 68, 0.1);
+}
+
+/* Grid Layouts for Modals */
+.zc-form-group {
+    margin-bottom: 1.5rem;
+}
+
+.zc-form-group label {
+    font-weight: 600;
+    color: #475569;
+    font-size: 0.8125rem;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.zc-form-group .form-control {
+    border-radius: 8px;
+    padding: 0.625rem 0.875rem;
+    border: 1px solid #e2e8f0;
+    font-size: 0.9375rem;
+}
+
+.zc-form-group .form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Modal Styling Improvements */
+.modal-content {
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.modal-header {
+    padding: 1.5rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.modal-title {
+    font-weight: 700;
+    color: #1e293b;
+    font-size: 1.25rem;
+}
+
+.modal-footer {
+    padding: 1.5rem;
+    border-top: 1px solid #f1f5f9;
+}
+
+/* Tab Overrides */
+.tab-content > .tab-pane {
+    display: none;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+}
+
+.tab-content > .tab-pane.show {
+    display: block !important;
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+/* Force modal visibility to override legacy CSS conflicts */
+.modal.show {
+    display: block !important;
+    opacity: 1 !important;
+    background: rgba(0,0,0,0.5) !important;
+}
+
+.modal-backdrop.show {
+    opacity: 0.5 !important;
+    display: block !important;
+}
+
+.modal-dialog {
+    margin-top: 100px !important;
+    z-index: 1070 !important;
+}

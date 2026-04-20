@@ -1,0 +1,36 @@
+INFO:     Started server process [592407]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:39768 - "GET /api/v1/workflow/bot/states?organizationId=test&moduleId=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37990 - "GET /api/v1/modules?scope=ORGANIZATION&referenceId=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37990 - "GET /api/v1/modules/1/layouts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37990 - "GET /api/v1/modules/1/layouts/201/fields HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37990 - "GET /api/v1/workflow/bot/states?organizationId=WVNsQnI3K1BUT1lRZWF3M0NibmlVUT09&moduleId=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37990 - "GET /api/data/v1/modules/1?viewType=FUNNEL HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37990 - "GET /api/v1/modules/1/fields?isSearchable=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37990 - "GET /api/v1/modules/1/fields?isSearchable=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37990 - "GET /api/v1/modules/1/layouts/201/fields/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37990 - "GET /api/v1/modules/1/system-defined-fields HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37990 - "GET /api/v1/tags HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37990 - "GET /api/v1/module-card?moduleId=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37990 - "GET /api/v1/modules/1/page-layouts/201 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37990 - "GET /api/v1/modules/get-target-modules/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37990 - "GET /api/v1/field-dependencies/by-layout/201 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37990 - "GET /api/v1/module-card/bold-field?moduleId=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "GET /api/v1/modules?scope=ORGANIZATION&referenceId=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "GET /api/v1/modules?scope=ORGANIZATION&referenceId=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "GET /api/v1/modules/1/layouts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "GET /api/v1/modules/1/layouts/201/fields HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "GET /api/v1/workflow/bot/states?organizationId=WVNsQnI3K1BUT1lRZWF3M0NibmlVUT09&moduleId=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "GET /api/data/v1/modules/1?viewType=FUNNEL HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "GET /api/v1/modules/1/fields?isSearchable=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "GET /api/v1/modules/1/fields?isSearchable=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "GET /api/v1/modules/1/layouts/201/fields/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "GET /api/v1/modules/1/system-defined-fields HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "GET /api/v1/tags HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "GET /api/v1/module-card?moduleId=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "GET /api/v1/modules/1/page-layouts/201 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "GET /api/v1/modules/get-target-modules/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "GET /api/v1/field-dependencies/by-layout/201 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "GET /api/v1/module-card/bold-field?moduleId=1 HTTP/1.1" 200 OK

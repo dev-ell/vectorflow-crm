@@ -1,0 +1,496 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------------< com.vector:ui >----------------------------
+[INFO] Building ui-Server 1.0.0
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) @ ui ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 827 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.14.1:compile (default-compile) @ ui ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 55 source files with javac [debug parameters release 17] to target/classes
+[INFO] -------------------------------------------------------------
+[WARNING] COMPILATION WARNING : 
+[INFO] -------------------------------------------------------------
+[WARNING] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/dto/TemplateDTO.java:[14,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[INFO] 1 warning
+[INFO] -------------------------------------------------------------
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/ZigCLMUIApplicationRunner.java:[13,31] package com.vector.commons.util does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/aws/client/AwsS3StorageService.java:[23,34] package com.vector.auth.jpa.entity does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/aws/client/AwsS3StorageService.java:[24,33] package com.vector.commons.consts does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/aws/client/AwsS3StorageService.java:[25,31] package com.vector.commons.util does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/aws/client/AwsS3StorageService.java:[39,104] cannot find symbol
+  symbol:   class CustomUserDetails
+  location: class com.vector.ui.aws.client.AwsS3StorageService
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/aws/client/AwsS3StorageService.java:[48,58] cannot find symbol
+  symbol:   class CustomUserDetails
+  location: class com.vector.ui.aws.client.AwsS3StorageService
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/BeanInitializer.java:[16,31] package com.vector.auth.service does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[18,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[19,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[20,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[21,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[22,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[23,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[24,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[25,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[26,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[27,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[28,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[29,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[30,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[31,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[32,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[33,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[34,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[35,42] package com.vector.commons.dto.module.data does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[36,42] package com.vector.commons.dto.module.data does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[37,44] package com.vector.commons.dto.module.render does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[38,34] package com.vector.commons.dto.org does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[39,36] package com.vector.commons.dto.query does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[40,36] package com.vector.commons.dto.query does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[41,32] package com.vector.commons.enums does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[42,32] package com.vector.commons.enums does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[43,32] package com.vector.commons.enums does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[44,32] package com.vector.commons.enums does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[45,31] package com.vector.commons.util does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[57,12] cannot find symbol
+  symbol:   class OrgMetaDataDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[60,51] cannot find symbol
+  symbol:   class ModuleDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[60,27] cannot find symbol
+  symbol:   class ModuleDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[69,97] cannot find symbol
+  symbol:   class LayoutDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[72,65] cannot find symbol
+  symbol:   class RefType
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[72,17] cannot find symbol
+  symbol:   class ModuleDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[75,70] cannot find symbol
+  symbol:   class RefType
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[75,17] cannot find symbol
+  symbol:   class ModuleDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[78,32] cannot find symbol
+  symbol:   class LayoutDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[81,32] cannot find symbol
+  symbol:   class LayoutDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[84,32] cannot find symbol
+  symbol:   class LayoutToFieldMappingDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[87,32] cannot find symbol
+  symbol:   class FieldDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[90,27] cannot find symbol
+  symbol:   class PageLayoutRenderDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[94,27] cannot find symbol
+  symbol:   class PageLayoutRenderDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[98,27] cannot find symbol
+  symbol:   class ModuleDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[101,27] cannot find symbol
+  symbol:   class ModuleDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[107,27] cannot find symbol
+  symbol:   class PageLayoutDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[114,79] cannot find symbol
+  symbol:   class ModuleType
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[117,32] cannot find symbol
+  symbol:   class FieldDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[121,32] cannot find symbol
+  symbol:   class FieldDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[125,27] cannot find symbol
+  symbol:   class LayoutDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[128,27] cannot find symbol
+  symbol:   class PageLayoutRenderDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[131,32] cannot find symbol
+  symbol:   class TagDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[137,48] cannot find symbol
+  symbol:   class FieldDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[140,48] cannot find symbol
+  symbol:   class FieldDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[155,39] cannot find symbol
+  symbol:   class ViewType
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[154,32] cannot find symbol
+  symbol:   class ModuleDataDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[159,17] cannot find symbol
+  symbol:   class ModuleDataDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[162,102] cannot find symbol
+  symbol:   class SearchQuery
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[165,27] cannot find symbol
+  symbol:   class ModuleDataDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[168,12] cannot find symbol
+  symbol:   class ModuleDataDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[172,26] cannot find symbol
+  symbol:   class SearchQuery
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[171,32] cannot find symbol
+  symbol:   class ModuleDataDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[176,26] cannot find symbol
+  symbol:   class SearchQuery
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[175,41] cannot find symbol
+  symbol:   class ModuleDataDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[180,26] cannot find symbol
+  symbol:   class SearchQuery
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[179,41] cannot find symbol
+  symbol:   class ModuleDataDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[187,32] cannot find symbol
+  symbol:   class ModuleDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/dto/TemplateDTO.java:[9,30] package com.vector.commons.dto does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/dto/TemplateDTO.java:[10,32] package com.vector.commons.enums does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/dto/TemplateDTO.java:[15,34] cannot find symbol
+  symbol: class BaseDTO
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[196,32] cannot find symbol
+  symbol:   class TagDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[205,79] cannot find symbol
+  symbol:   class SearchQuery
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[208,68] cannot find symbol
+  symbol:   class SearchQuery
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[211,32] cannot find symbol
+  symbol:   class LayoutDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[214,32] cannot find symbol
+  symbol:   class LayoutDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[217,12] cannot find symbol
+  symbol:   class TemplateCheckpoint
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[226,80] cannot find symbol
+  symbol:   class RefType
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[226,32] cannot find symbol
+  symbol:   class ModuleLinkDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[229,80] cannot find symbol
+  symbol:   class RefType
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[230,35] cannot find symbol
+  symbol:   class SearchQuery
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[229,27] cannot find symbol
+  symbol:   class ModuleLinksPageDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[233,32] cannot find symbol
+  symbol:   class FieldDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[242,32] cannot find symbol
+  symbol:   class TemplateAuditLogDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[251,32] cannot find symbol
+  symbol:   class TemplateUsageMappingDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[254,17] cannot find symbol
+  symbol:   class TimelineEntryDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[259,32] cannot find symbol
+  symbol:   class ModuleDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[262,32] cannot find symbol
+  symbol:   class ModuleDataDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[266,32] cannot find symbol
+  symbol:   class ModuleLinkRenderDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[270,12] cannot find symbol
+  symbol:   class DocumentImportJobDetails
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[273,12] cannot find symbol
+  symbol:   class DocumentImportJobDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[276,12] cannot find symbol
+  symbol:   class DocumentImportRecordDetails
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[280,12] cannot find symbol
+  symbol:   class DocumentImportRecordDetails
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[284,65] cannot find symbol
+  symbol:   class ModuleDataAccessGroupDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[284,27] cannot find symbol
+  symbol:   class ModuleDataAccessGroupDTO
+  location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[INFO] 100 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.734 s
+[INFO] Finished at: 2026-04-20T22:47:48+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.14.1:compile (default-compile) on project ui: Compilation failure: Compilation failure: 
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/ZigCLMUIApplicationRunner.java:[13,31] package com.vector.commons.util does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/aws/client/AwsS3StorageService.java:[23,34] package com.vector.auth.jpa.entity does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/aws/client/AwsS3StorageService.java:[24,33] package com.vector.commons.consts does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/aws/client/AwsS3StorageService.java:[25,31] package com.vector.commons.util does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/aws/client/AwsS3StorageService.java:[39,104] cannot find symbol
+[ERROR]   symbol:   class CustomUserDetails
+[ERROR]   location: class com.vector.ui.aws.client.AwsS3StorageService
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/aws/client/AwsS3StorageService.java:[48,58] cannot find symbol
+[ERROR]   symbol:   class CustomUserDetails
+[ERROR]   location: class com.vector.ui.aws.client.AwsS3StorageService
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/BeanInitializer.java:[16,31] package com.vector.auth.service does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[18,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[19,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[20,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[21,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[22,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[23,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[24,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[25,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[26,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[27,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[28,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[29,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[30,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[31,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[32,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[33,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[34,37] package com.vector.commons.dto.module does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[35,42] package com.vector.commons.dto.module.data does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[36,42] package com.vector.commons.dto.module.data does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[37,44] package com.vector.commons.dto.module.render does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[38,34] package com.vector.commons.dto.org does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[39,36] package com.vector.commons.dto.query does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[40,36] package com.vector.commons.dto.query does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[41,32] package com.vector.commons.enums does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[42,32] package com.vector.commons.enums does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[43,32] package com.vector.commons.enums does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[44,32] package com.vector.commons.enums does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[45,31] package com.vector.commons.util does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[57,12] cannot find symbol
+[ERROR]   symbol:   class OrgMetaDataDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[60,51] cannot find symbol
+[ERROR]   symbol:   class ModuleDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[60,27] cannot find symbol
+[ERROR]   symbol:   class ModuleDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[69,97] cannot find symbol
+[ERROR]   symbol:   class LayoutDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[72,65] cannot find symbol
+[ERROR]   symbol:   class RefType
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[72,17] cannot find symbol
+[ERROR]   symbol:   class ModuleDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[75,70] cannot find symbol
+[ERROR]   symbol:   class RefType
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[75,17] cannot find symbol
+[ERROR]   symbol:   class ModuleDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[78,32] cannot find symbol
+[ERROR]   symbol:   class LayoutDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[81,32] cannot find symbol
+[ERROR]   symbol:   class LayoutDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[84,32] cannot find symbol
+[ERROR]   symbol:   class LayoutToFieldMappingDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[87,32] cannot find symbol
+[ERROR]   symbol:   class FieldDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[90,27] cannot find symbol
+[ERROR]   symbol:   class PageLayoutRenderDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[94,27] cannot find symbol
+[ERROR]   symbol:   class PageLayoutRenderDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[98,27] cannot find symbol
+[ERROR]   symbol:   class ModuleDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[101,27] cannot find symbol
+[ERROR]   symbol:   class ModuleDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[107,27] cannot find symbol
+[ERROR]   symbol:   class PageLayoutDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[114,79] cannot find symbol
+[ERROR]   symbol:   class ModuleType
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[117,32] cannot find symbol
+[ERROR]   symbol:   class FieldDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[121,32] cannot find symbol
+[ERROR]   symbol:   class FieldDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[125,27] cannot find symbol
+[ERROR]   symbol:   class LayoutDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[128,27] cannot find symbol
+[ERROR]   symbol:   class PageLayoutRenderDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[131,32] cannot find symbol
+[ERROR]   symbol:   class TagDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[137,48] cannot find symbol
+[ERROR]   symbol:   class FieldDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[140,48] cannot find symbol
+[ERROR]   symbol:   class FieldDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[155,39] cannot find symbol
+[ERROR]   symbol:   class ViewType
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[154,32] cannot find symbol
+[ERROR]   symbol:   class ModuleDataDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[159,17] cannot find symbol
+[ERROR]   symbol:   class ModuleDataDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[162,102] cannot find symbol
+[ERROR]   symbol:   class SearchQuery
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[165,27] cannot find symbol
+[ERROR]   symbol:   class ModuleDataDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[168,12] cannot find symbol
+[ERROR]   symbol:   class ModuleDataDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[172,26] cannot find symbol
+[ERROR]   symbol:   class SearchQuery
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[171,32] cannot find symbol
+[ERROR]   symbol:   class ModuleDataDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[176,26] cannot find symbol
+[ERROR]   symbol:   class SearchQuery
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[175,41] cannot find symbol
+[ERROR]   symbol:   class ModuleDataDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[180,26] cannot find symbol
+[ERROR]   symbol:   class SearchQuery
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[179,41] cannot find symbol
+[ERROR]   symbol:   class ModuleDataDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[187,32] cannot find symbol
+[ERROR]   symbol:   class ModuleDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/dto/TemplateDTO.java:[9,30] package com.vector.commons.dto does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/dto/TemplateDTO.java:[10,32] package com.vector.commons.enums does not exist
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/dto/TemplateDTO.java:[15,34] cannot find symbol
+[ERROR]   symbol: class BaseDTO
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[196,32] cannot find symbol
+[ERROR]   symbol:   class TagDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[205,79] cannot find symbol
+[ERROR]   symbol:   class SearchQuery
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[208,68] cannot find symbol
+[ERROR]   symbol:   class SearchQuery
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[211,32] cannot find symbol
+[ERROR]   symbol:   class LayoutDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[214,32] cannot find symbol
+[ERROR]   symbol:   class LayoutDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[217,12] cannot find symbol
+[ERROR]   symbol:   class TemplateCheckpoint
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[226,80] cannot find symbol
+[ERROR]   symbol:   class RefType
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[226,32] cannot find symbol
+[ERROR]   symbol:   class ModuleLinkDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[229,80] cannot find symbol
+[ERROR]   symbol:   class RefType
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[230,35] cannot find symbol
+[ERROR]   symbol:   class SearchQuery
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[229,27] cannot find symbol
+[ERROR]   symbol:   class ModuleLinksPageDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[233,32] cannot find symbol
+[ERROR]   symbol:   class FieldDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[242,32] cannot find symbol
+[ERROR]   symbol:   class TemplateAuditLogDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[251,32] cannot find symbol
+[ERROR]   symbol:   class TemplateUsageMappingDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[254,17] cannot find symbol
+[ERROR]   symbol:   class TimelineEntryDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[259,32] cannot find symbol
+[ERROR]   symbol:   class ModuleDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[262,32] cannot find symbol
+[ERROR]   symbol:   class ModuleDataDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[266,32] cannot find symbol
+[ERROR]   symbol:   class ModuleLinkRenderDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[270,12] cannot find symbol
+[ERROR]   symbol:   class DocumentImportJobDetails
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[273,12] cannot find symbol
+[ERROR]   symbol:   class DocumentImportJobDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[276,12] cannot find symbol
+[ERROR]   symbol:   class DocumentImportRecordDetails
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[280,12] cannot find symbol
+[ERROR]   symbol:   class DocumentImportRecordDetails
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[284,65] cannot find symbol
+[ERROR]   symbol:   class ModuleDataAccessGroupDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] /home/moglix/personal/Vectorium/ui/src/main/java/com/vector/ui/conf/feign/ApiServerFeignClient.java:[284,27] cannot find symbol
+[ERROR]   symbol:   class ModuleDataAccessGroupDTO
+[ERROR]   location: interface com.vector.ui.conf.feign.ApiServerFeignClient
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

@@ -1,0 +1,55 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: clm-ui-server
+  config:
+    import: "optional:file:.env[.properties]"
+  profiles:
+    active: dev
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+  freemarker:
+    template-loader-path: classpath:/templates/
+    suffix: .ftl
+    content-type: text/html
+    prefer-file-system-access: false
+
+eureka:
+  client:
+    enabled: false
+
+vector:
+  server-base-url: http://localhost:8000
+  app-server-base-url: http://localhost:8083
+  api-server-base-url: http://localhost:8000
+  workflow-auth-controller-url: /api/v1/workflow/auth
+  workflow-bot-controller-url: /api/v1/workflow/bot
+  workflow-state-controller-url: /api/v1/workflow/state
+  workflow-encrpyt-org-id-url: /api/v1/workflow/encrypt/{organizationId}
+  api:
+    roles-by-orgid-productid: /api/v1/roles
+    permission-by-moduletype-all: /api/v1/permissions/all
+    create-roles: /api/v1/roles/create
+    associate-module-roles-permissions: /api/v1/roles/associate
+    user-subordinates: /api/v1/users/subordinates
+    user-supervisors: /api/v1/users/supervisors
+  product-id: 1
+  basic-auth-token: dGVzdDp0ZXN0
+  app:
+    logout-url: http://localhost:8083/logout
+    redirect-url: http://localhost:8083/home
+  opensearch:
+    use-ssl: false
+    host: localhost
+    port: 9200
+    username: admin
+    password: admin
+  aws-s3:
+    bucket: vector-clm-storage
+
+logging:
+  config: classpath:log4j2-spring.xml
+

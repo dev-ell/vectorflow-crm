@@ -1,0 +1,274 @@
+.hovertable tr.row-hide {
+  display: none;
+}
+.hovertable tr.field-hide {
+  display: none;
+}
+.zc-click-module li.row-hide {
+  display: none;
+}
+.hovertable tr.row-found {
+  display: block;
+}
+.error-msg {
+  display: block;
+  color: red;
+}
+.col-md-12 .error-msg.show-or-hide {
+  display: none;
+}
+.zc-btn-row .error-msg.show-or-hide {
+  display: none;
+}
+.status-hide{
+  display: none;
+}
+.highlight {
+	border: 1px solid #DDE2EA;
+	border-radius: 0.8rem;
+  height: 4.8rem;
+	background-color: rgba(15, 20, 37, 0.04);
+}
+
+.highlight-section {
+	border: 1px solid #DDE2EA;
+	border-radius: 0.8rem;
+  height: 10rem;
+	background-color: rgba(15, 20, 37, 0.04);
+}
+.zc-search-module .zc-click-module li.noMatchFound {
+  margin-top: 1.4rem;
+}
+.zc-search-module .zc-click-module li.noMatchFound span{
+  font-size: 1.4rem;
+  line-height: 2.4rem;
+}
+
+.add-section-drag{
+  color: #0F1425;
+  text-decoration: none;
+  width: 100%;
+  border-radius: 0.4rem;
+  height: 4rem;
+  text-transform: capitalize;
+  font-size: 1.2rem;
+  font-weight: 400;
+  display: inline-flex;
+  background-color: #ffffff;
+  align-items: center;
+  padding: 1rem 1.2rem;
+  font-family: "Poppins", sans-serif;
+}
+.add-section-drag i{
+  font-size: 2rem;
+  margin-right: 0.8rem;
+}
+
+.add-section-drag:hover{
+  box-shadow: 0px 5px 10px rgba(0,0,0,.15);
+}
+
+body .zcfix-table.crm-main-wrapper .zc-leadtable.zc-main-inner .zc-table-outer .zc-table-box .zc-tablewrap table thead{z-index: 1;}
+
+body .zcfix-table.crm-main-wrapper .zc-leadtable.zc-main-inner .zc-table-outer .zc-table-box .zc-table-top{z-index: 2;}
+
+.success-msg {
+  color: green;
+  margin: 40px;
+}
+
+.failure-msg {
+  color: red;
+  margin: 40px;
+}
+
+body .displayrelative .displaycoloumnbox{z-index: 2;}
+
+.zc-tablewrap{
+  overflow-x: auto;
+}
+
+.zc-form-date {
+  padding: 0 1rem;
+  font-size: 1.2rem;
+  border-radius: 0.4rem;
+  border: 0.1rem solid #dde2ea;
+  height: 3.2rem;
+  width: 100%;
+}
+
+.input-field-error {
+  border: 1px solid red;
+}
+
+.addon-newtag .tag-adder .adder-wrap .zcnew-tag.error-msg {
+  border-color: #f88;
+}
+
+.addon-newtag .tag-adder .adder-wrap .zcnew-tag .zcinput{
+  background: transparent;
+}
+/* Start pipeline display page fixes */
+.zc-titletext {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center
+}
+
+.zc-titletext p {
+  margin: 0;
+  color: #0f1425;
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 2.1rem;
+  padding-right: 1rem;
+  width: 80rem;
+  font-family: "Poppins", sans-serif
+}
+
+@media(max-width: 991px) {
+  .zc-titletext p {
+    width: 65rem
+  }
+}
+
+@media(max-width: 767px) {
+  .zc-titletext p {
+    width: 100%;
+    padding: 0;
+    margin: 0 0 1rem
+  }
+}
+
+.zc-titletext .zc-multiactisearch {
+  margin-left: auto
+}
+
+.zc-titletext .zc-multiactisearch .multiactionbtn {
+  min-width: 1px
+}
+
+@media(max-width: 767px) {
+  .zc-titletext .zc-multiactisearch {
+    margin: 0
+  }
+}
+
+.zc-pipelinetop .zc-pipeline .pipeline-left .pipeline-title h2 {
+  margin: 0;
+  font-weight: 500;
+  line-height: 3rem;
+  color: rgba(15, 20, 37, .84);
+  font-size: 2rem;
+  font-family: "Poppins", sans-serif
+}
+
+.zc-pipelinetop .zc-pipeline{
+  flex-wrap: wrap;
+}
+.zc-pipelinetop pipeline-left{
+  width: 100%;
+}
+
+/* end pipeline display page fixes */
+
+.idwraptag .tag-tool.active .vector-tootip  {
+  left:0;
+  right: auto;
+}
+
+#CustomLeadCardModel .availablejstags .makeBold{
+  display: none;
+}
+
+#CustomLeadCardModel .availablejstags .boldface{
+  display: none;
+}
+
+#CustomLeadCardModel .availablejstags .unbold{
+  display: none;
+}
+
+#CustomLeadCardModel .availablejstags .dotsgroup{
+  display: none;
+}
+
+.dissabled {
+  opacity: .6;
+  pointer-events: none;
+}
+
+.overlay-custom-class{
+  background: rgba(15, 20, 37, 0.66);
+}
+
+.zc-tablewrap table tr td.text-center {
+  text-align: center;
+}
+.upload_file .form-control {
+  margin-bottom: 0px;
+}
+.file-name-no-wrap {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 290px;
+  overflow: hidden;
+}
+.disable-label {
+  color: #7f7f7f !important;
+  pointer-events: none !important;
+}
+
+.hiding-field-overflow {
+    overflow: hidden;
+}
+.convertleadmodel .zc-popup-sidebar .zc-popup-top .zc-popup-title {
+  flex-flow: column;
+}
+
+
+
+.daterangepicker .drp-buttons .btn-sm.btn-primary.applyBtn,
+.daterangepicker .drp-buttons .btn.cancelBtn{
+  height: 3.2rem;font-size: 1.2rem;line-height: 1.8rem;border-radius: 0.4rem;margin: 0 1.2rem 0 0;padding: 0 1rem !important;font-family: "Poppins",sans-serif;box-shadow: none !important;font-weight: 400 !important;
+}
+
+.daterangepicker .drp-buttons .btn-sm.btn-primary.applyBtn{background: #2776df;color: #fff;}
+.daterangepicker .drp-buttons .btn-sm.btn-primary.applyBtn:hover{background: #0665c7;}
+
+.daterangepicker .drp-buttons .btn.cancelBtn{
+  background: rgba(0,0,0,0);border:1px solid #dde2ea;color: rgba(15,20,37,.66);font-weight: normal;box-shadow: none; font-family: "Poppins",sans-serif;
+}
+.daterangepicker .drp-buttons .btn.cancelBtn:hover{color: #2776df; border-color: #2776df;}
+
+.daterangepicker .calendar-time select,
+.daterangepicker .calendar-table table select{    height: 30px;
+  border: solid 1px #dde2ea;
+  outline: none;
+  box-shadow: none;
+  background: #fff;}
+
+  .daterangepicker .calendar-table th, .daterangepicker .calendar-table td{font-weight: normal;}
+  .daterangepicker .calendar-table td.available{color: #0f1425;}
+  .daterangepicker .calendar-table td.available.ends{color: rgba(15,20,37,.44);}
+  .daterangepicker .calendar-table td.active{color:#fff;}
+
+  .upper-group .form-control, .no-upper-group .form-control, .SumoSelect>.CaptionCont {text-transform: none !important;}
+
+
+.zc-popup-outer .zc-popup-sidebar .zc-popup-form .calendar-table td {
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.zc-popup-outer .zc-popup-sidebar .zc-popup-form .calendar-table td:hover{
+  background-color: #eee;
+}
+
+.zc-popup-outer .zc-popup-sidebar .zc-popup-form .calendar-table td.active,
+.zc-popup-outer .zc-popup-sidebar .zc-popup-form .calendar-table td.active:hover{
+background:#7eb5f4
+}
+
+

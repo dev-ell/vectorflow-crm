@@ -1,0 +1,10 @@
+<svg width="70" height="70" viewBox="0 0 70 70" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect width="70" height="70" rx="8" fill="#E8EEF3"/>
+<rect x="15" y="15" width="40" height="40" fill="url(#pattern0)"/>
+<defs>
+<pattern id="pattern0" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_4123_44079" transform="scale(0.015625)"/>
+</pattern>
+<image id="image0_4123_44079" width="64" height="64" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAABB5JREFUeF7tmk1oXFUUx3/nTTBEm0XBBsVPKm4suChiSaUWS7DzpoUqfhVqrXbVrVAyk40dhDbvDa0uXLgIQilWrWCjIPOmiAitIlkFycavFivSVKVUDbVJSd6RO5M0n5PMfalwJ3lnOXP+l/P/3/PuPffcK8y1QiVLrK8g+gTIXcBfIN+jcT9xpo+j26/NwzTxD3Iz9p7yOmL5AOhahM8w6u2jtP2LJuY8K/SaADXy3wIPNUBsHOUlSv7pBnydd6kJkI/MjC4283OJXEMmHiXYecF5hksEKOTLPkjZmohwksB/2RrnGEDIRx8CuxPENYbeWEdp10gCrDMQkwEXQe5PFlG8lXDH2WRYN1AmA0aB1kThiO4myJ1KhHUEZAT4E7gzUTwiPkG2kgjrCEgoRGdRtiSKZzx+kGM7LibCOgIyAryO8laCeAYJ/Y0JcE5BhOJXa7g++hNgyt7GTfVZSrlPGwe46VkrhArlp9FqLZBpKMwVUgMYrtNnge7yHkTeW3JHUDnF7a2vUnzK7B5Nb9MCGCr5ygbQEMgukA3ngSJh9iSINj3zSQKzBZhidfBMB97EZoS7QUZAhgiz360U0jN5LCzASmRah1MqwCqa7AWpphnQVBlQ+Hw9cWYLHo8D9wJrUdqqfUvRUdT7GeIfmZBvOJodamS3muwIVfohvsNODHmT0P+6LqZQ6UI1bzWmeqV5/cYXPs6wfs0eVA4gdFqMdxn0BCLvEvi/1MNNtcT+AdotBgeR5wmyn9TFdFf2InrCakx0H2FuGtMTdRLTB2ywG2eW9xjwNm0jhyi+eGPuOO4KkK90gx4GWpZBfgZUBsi07OJI1+/z64B85FYGFKIjKD23hvisUYaQia0EO69O/epeBoh3G6om7f8vO03oP+emACpvINWF03JBttRqxvrlWAYwfuu++UVF+YG2gUcoFmPXBLCcymW5Zwn9M6tZgOOE/murWAD9lTD3QLMJ8Mdko2Yt4C3rAzBgkYddF+ASQh/ifUTr3xduVnLdn7UjrdvMvTbopsRCqOx3WACJ8Fr20tt1pS7B6jmh/TiQ7JJW5LCrAgzyr3byTs7U8YtbsehxfdMA8NhSrgv8/76bAohuJMgNNkyodvK0f7UinHNPAOEcgf9kw+SNYy0LhoEOKxycd1AAOUiQPWZJxLxySfLOYdg9ATw20+ub90p2VoiKKIfsQFx1UADtoDdnruztrFDej1Zvtmxs1DUBxgizbY308uaxzEfmmY/5DGxMXRPgCqGf7LFGd/kZRPpt2Btf1wS4ROjfY0ui6m9euKpGtljXBPiN0L/PlkRNgPI2VL60xaYCVBVzpilKmgHpJ5CuAekimO4CtltZug2mdUBaCKWVYFoKp2eB9DCUngbT43DaD0gbImlHyPYcsepbYv8BIHScTiEAdfwAAAAASUVORK5CYII="/>
+</defs>
+</svg>

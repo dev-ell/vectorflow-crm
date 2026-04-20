@@ -1,0 +1,1234 @@
+html {
+  font-size: 62.5%;
+}
+@media (max-width: 1460px) {
+  html {
+    font-size: 60%;
+  }
+}
+@media (max-width: 1337px) {
+  html {
+    font-size: 58%;
+  }
+}
+@media (max-width: 1287px) {
+  html {
+    font-size: 57%;
+  }
+}
+html body.standard-body {
+  background-color: #fff;
+}
+
+/*startedscreen*/
+.startedscreen {
+  background-size: 100%;
+  background-color: #F4F8FB;
+  background-repeat: no-repeat;
+  background-image: url(../images/startedbg.png);
+}
+.startedscreen .welscreenwrap {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+.startedscreen .welscreenwrap .screenstartwrap {
+  width: 54rem;
+  margin-top: 5rem;
+  padding-bottom: 3rem;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap {
+    margin-top: 3rem;
+  }
+}
+@media (max-width: 767px) {
+  .startedscreen .welscreenwrap .screenstartwrap {
+    width: 100%;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .getting-started-slider {
+  margin-bottom: 3.8rem;
+}
+.startedscreen .welscreenwrap .screenstartwrap .logowrap {
+  display: flex;
+  margin-bottom: 3.6rem;
+  justify-content: center;
+}
+.startedscreen .welscreenwrap .screenstartwrap .logowrap a {
+  display: flex;
+}
+.startedscreen .welscreenwrap .screenstartwrap .logowrap a img {
+  max-width: 16rem;
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap .logowrap a img {
+    max-width: 14rem;
+  }
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap .logowrap {
+    margin-bottom: 2rem;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .gettingtext {
+  text-align: center;
+  margin-bottom: 3.6rem;
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap .gettingtext {
+    margin-bottom: 2rem;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .gettingtext h1 {
+  margin: 0;
+  color: #0F1425;
+  font-weight: 400;
+  font-size: 3.2rem;
+  line-height: 4.5rem;
+  font-family: "Poppins", sans-serif;
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap .gettingtext h1 {
+    font-size: 2.2rem;
+    line-height: 3.5rem;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .gettingtext p {
+  margin: 0;
+  font-size: 1.6rem;
+  line-height: 2.7rem;
+  letter-spacing: 0.02em;
+  color: rgba(15, 20, 37, 0.84);
+  font-family: "Poppins", sans-serif;
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap .gettingtext p {
+    font-size: 1.4rem;
+    line-height: 2rem;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform {
+  width: 100%;
+  min-height: 45rem;
+  position: relative;
+  background: #FFFFFF;
+  border-radius: 1.2rem;
+  padding-top: 2.4rem;
+  box-shadow: 0px 27px 27px rgba(0, 0, 0, 0.05);
+}
+@media (max-width: 767px) {
+  .startedscreen .welscreenwrap .screenstartwrap .startform {
+    min-height: 1px;
+    padding-top: 1.5rem;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform.thirdview, .startedscreen .welscreenwrap .screenstartwrap .startform.fifthview {
+  padding-bottom: 5rem;
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap .startform.thirdview, .startedscreen .welscreenwrap .screenstartwrap .startform.fifthview {
+    padding-bottom: 2.4rem;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform.fifthview {
+  height: 100%;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .weltext {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2.4rem;
+  padding-left: 3.2rem;
+  padding-right: 3.2rem;
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap .startform .weltext {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .weltext .weltextleft {
+  display: flex;
+  align-items: center;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .weltext .weltextright {
+  margin-left: auto;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .weltext .weltextright i {
+  margin: 0 0.6rem 0 0;
+}
+@media (max-width: 767px) {
+  .startedscreen .welscreenwrap .screenstartwrap .startform .weltext .weltextright {
+    white-space: nowrap;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .weltext i {
+  max-width: 2.6rem;
+  margin-right: 2rem;
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap .startform .weltext i {
+    margin-right: 1.5rem;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .weltext .backicon {
+  margin-right: 0.9rem;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .weltext .backicon a {
+  display: flex;
+  width: 3.5rem;
+  height: 3.5rem;
+  align-items: center;
+  border-radius: 100%;
+  justify-content: center;
+  background: #fff;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .weltext .backicon a:hover {
+  background: #e7e2e2;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .weltext .entertitle h2 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 3rem;
+  color: rgba(15, 20, 37, 0.84);
+  font-family: "Poppins", sans-serif;
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap .startform .weltext .entertitle h2 {
+    font-size: 1.6rem;
+    line-height: 2.6rem;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .weltext .entertitle p {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.8rem;
+  color: rgba(15, 20, 37, 0.55);
+  font-family: "Poppins", sans-serif;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap {
+  padding-left: 3.2rem;
+  padding-right: 3.2rem;
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .mobile-fields {
+  margin-bottom: 2.4rem;
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .mobile-fields {
+    margin-bottom: 1.5rem;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .mobile-fields .form-group {
+  margin-bottom: 0;
+  /*07-02-2023*/
+}
+@media (max-width: 767px) {
+  .startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .mobile-fields .form-group .form-title {
+    font-size: 1.2rem;
+    padding-right: 4rem;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .nomidtext .CaptionCont > span {
+  margin-top: 0;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .nomidtext .CaptionCont .search-txt {
+  padding-top: 0;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .smrow {
+  margin-left: -1rem;
+  margin-right: -1rem;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .smrow > .col-md-6 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .smmdgap .upper-group {
+  margin-bottom: 1rem;
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .form-group {
+    margin-bottom: 1.5rem;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .form-group .SumoSelect > .CaptionCont > label > i {
+  right: 2rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-color: rgba(15, 20, 37, 0.66) transparent transparent transparent;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .form-group .SumoSelect.open .CaptionCont {
+  border-color: #ACC8FB;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .form-group .form-control {
+  text-transform: lowercase;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .form-group .form-control:focus {
+  border-color: #ACC8FB;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .upload_file {
+  padding: 0;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .upload_file .form-control .upload_label {
+  display: flex;
+  padding: 2.4rem;
+  align-items: center;
+  min-height: 18.2rem;
+  background: #F4F8FB;
+  border-radius: 0.8rem;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .upload_file .form-control .upload_label > .dragbox {
+  width: 100%;
+  margin-bottom: 2.4rem;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .upload_file .form-control .upload_label .downloadfile a {
+  display: flex;
+  color: #2776DF;
+  font-size: 1.2rem;
+  line-height: 1.8rem;
+  align-items: center;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .upload_file .form-control .upload_label .downloadfile a i {
+  margin-right: 0.5rem;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .uploadsuccess {
+  display: flex;
+  align-items: center;
+  min-height: 18.2rem;
+  border-radius: 0.8rem;
+  margin-bottom: 10.4rem;
+  background: #FFFFFF;
+  justify-content: center;
+  border: 0.1rem solid #DDE2EA;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .uploadsuccess .uploadwrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .uploadsuccess .successfullyimg {
+  display: flex;
+  margin-bottom: 1.5rem;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .uploadsuccess p {
+  margin: 0 0 0.5rem;
+  color: #0F1425;
+  font-size: 1.4rem;
+  line-height: 2.1rem;
+  font-family: "Poppins", sans-serif;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .uploadsuccess .removefilewrap {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.4rem;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .uploadsuccess .removefilewrap span {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: rgba(15, 20, 37, 0.55);
+  font-family: "Poppins", sans-serif;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .uploadsuccess .removefilewrap span + a {
+  margin-left: 0.8rem;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .uploadsuccess .removefilewrap a {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  text-decoration: none;
+  color: rgba(15, 20, 37, 0.84);
+  font-family: "Poppins", sans-serif;
+  border-bottom: 1px dotted rgba(15, 20, 37, 0.84);
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .uploadsuccess .removefilewrap a:hover {
+  color: #2776DF;
+  border-color: #2776DF;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .uploadsuccess .prebtn {
+  height: 3.2rem;
+  padding: 0 0.8rem;
+  display: flex;
+  color: #0F1425;
+  font-size: 1.2rem;
+  line-height: 1.8rem;
+  align-items: center;
+  background: #FFFFFF;
+  border-radius: 0.4rem;
+  justify-content: center;
+  text-decoration: none;
+  border: 0.1rem solid #DDE2EA;
+  font-family: "Poppins", sans-serif;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .uploadsuccess .prebtn:hover {
+  color: #2776DF;
+  border-color: #2776DF;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .uploadsuccess .prebtn:hover i svg path {
+  stroke: #2776DF;
+  transition: 0.3s all ease-in-out;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .uploadsuccess .prebtn i {
+  line-height: 0;
+  margin-right: 0.4rem;
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap .startform .startinputwrap .uploadsuccess {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    text-align: center;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .starttablewrap {
+  padding: 0;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .starttable {
+  margin-bottom: 3rem;
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap .startform .starttable {
+    margin-bottom: 1rem;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startcontinue {
+  display: flex;
+  justify-content: center;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startcontinue.discontinue a {
+  opacity: 0.4;
+  box-shadow: inset 0px -33px 4px rgba(0, 0, 0, 0.04);
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startcontinue .zc-btn {
+  display: flex;
+  height: 4.2rem;
+  color: #FFFFFF;
+  font-weight: 500;
+  font-size: 1.4rem;
+  padding: 0 3.2rem;
+  background: #2776DF;
+  line-height: 4.6rem;
+  border-radius: 0.8rem;
+  text-decoration: none;
+  box-shadow: inset 0px -33px 4px rgba(0, 0, 0, 0.04);
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .startcontinue .zc-btn:hover {
+  background: #0665C7;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .screendone {
+  left: -1rem;
+  width: 2.6rem;
+  height: 2.6rem;
+  top: 3.3rem;
+  display: flex;
+  position: absolute;
+  border-radius: 100%;
+  align-items: center;
+  background: #59D5A0;
+  justify-content: center;
+  border: 4px solid #FFFFFF;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.03);
+  transform: scale(1.25);
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .screendone i {
+  line-height: 0;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .viewperwrap {
+  font-size: 1.2rem;
+  line-height: 1.8rem;
+  margin: 0 0 2.4rem 0;
+  color: rgba(15, 20, 37, 0.55);
+  font-family: "Poppins", sans-serif;
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap .startform .viewperwrap {
+    margin-bottom: 2rem;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .viewperwrap a {
+  font-size: 1rem;
+  display: inline-flex;
+  line-height: 1.4rem;
+  text-decoration: none;
+  color: rgba(15, 20, 37, 0.84);
+  border-bottom: 1px dotted rgba(15, 20, 37, 0.84);
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .viewperwrap a:hover {
+  color: #0665C7;
+  border-color: #0665C7;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .newbtnwrap {
+  display: flex;
+  margin-bottom: 3.4rem;
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap .startform .newbtnwrap {
+    margin-bottom: 2rem;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .newbtnwrap a i {
+  margin: 0 0.6rem 0 0;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .newbtnwrap .saveaddwrap {
+  display: flex;
+  align-items: center;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .newbtnwrap .inviteuserbox {
+  padding: 0;
+  display: flex;
+  margin: 0 0 0 2.3rem;
+  list-style-type: none;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .newbtnwrap .inviteuserbox li {
+  margin-left: -0.3rem;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .newbtnwrap .inviteuserbox li a {
+  text-decoration: none;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .newbtnwrap .inviteuserbox li a .inboxwrap {
+  width: 2.4rem;
+  height: 2.4rem;
+  display: flex;
+  font-size: 1rem;
+  font-weight: 600;
+  align-items: center;
+  border-radius: 100%;
+  justify-content: center;
+  text-transform: uppercase;
+  font-family: "Poppins", sans-serif;
+  box-shadow: 0px 4px 4px rgba(234, 70, 122, 0.05);
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .newbtnwrap .inviteuserbox li a .inboxwrap.pinkbox {
+  color: #EA467A;
+  background: #F9DFE7;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .newbtnwrap .inviteuserbox li a .inboxwrap.nvbluebox {
+  color: #1B3943;
+  background: #A6D6E2;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .newbtnwrap .inviteuserbox li a .inboxwrap.yellbox {
+  color: #684E07;
+  background: #FDEDC1;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform .newbtnwrap .inviteuserbox li a .inboxwrap.bluebox {
+  color: #391A87;
+  background: #E0D7FD;
+}
+.startedscreen .welscreenwrap .screenstartwrap .startform.fourthview, .startedscreen .welscreenwrap .screenstartwrap .startform.fifthview, .startedscreen .welscreenwrap .screenstartwrap .startform.newuseraddlist {
+  position: absolute;
+  top: 0;
+  z-index: 2;
+}
+.startedscreen .welscreenwrap .screenstartwrap .timewrap {
+  display: flex;
+  font-weight: 400;
+  font-size: 1.1rem;
+  margin-top: 2.4rem;
+  position: relative;
+  line-height: 1.6rem;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  color: rgba(15, 20, 37, 0.44);
+  font-family: "Poppins", sans-serif;
+}
+.startedscreen .welscreenwrap .screenstartwrap .timewrap a {
+  color: #2776DF;
+  margin-left: 0.5rem;
+  text-decoration: none;
+}
+.startedscreen .welscreenwrap .screenstartwrap .timewrap a:hover {
+  color: #0665C7;
+}
+@media (max-width: 479px) {
+  .startedscreen .welscreenwrap .screenstartwrap .timewrap a {
+    width: 100%;
+    margin: 0.5rem 0 0;
+    text-align: center;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .timewrap .timestandard {
+  right: 0;
+  width: 36rem;
+  bottom: 40px;
+  z-index: 999;
+  display: none;
+  opacity: 0;
+  visibility: hidden;
+  position: absolute;
+  padding: 1.5rem 1rem;
+  border-radius: 0.8rem;
+  background: #FFFFFF;
+  box-shadow: 0px 2px 22px rgba(36, 39, 44, 0.11);
+}
+.startedscreen .welscreenwrap .screenstartwrap .timewrap .timestandard .standardsearch {
+  position: relative;
+  margin-bottom: 1rem;
+  padding-left: 2.5rem;
+}
+.startedscreen .welscreenwrap .screenstartwrap .timewrap .timestandard .standardsearch .btn-search {
+  top: 50%;
+  padding: 0;
+  left: 1rem;
+  border: none;
+  position: absolute;
+  background: transparent;
+  transform: translateY(-50%);
+}
+.startedscreen .welscreenwrap .screenstartwrap .timewrap .timestandard .standardsearch input {
+  width: 100%;
+  border: none;
+  height: 2.4rem;
+  padding: 0 0.8rem;
+  font-size: 1.2rem;
+  color: rgba(15, 20, 37, 0.66);
+  font-family: "Poppins", sans-serif;
+}
+.startedscreen .welscreenwrap .screenstartwrap .timewrap .timestandard .standardlist {
+  margin: 0;
+  padding: 0;
+  max-height: 20.5rem;
+  list-style-type: none;
+}
+.startedscreen .welscreenwrap .screenstartwrap .timewrap .timestandard .standardlist li {
+  font-weight: 400;
+  color: #0F1425;
+  font-size: 1.3rem;
+  line-height: 2.1rem;
+  padding: 0.8rem 1rem;
+  border-radius: 0.8rem;
+  transition: ease-in-out 0.3s;
+  font-family: "Poppins", sans-serif;
+}
+.startedscreen .welscreenwrap .screenstartwrap .timewrap .timestandard .standardlist li:hover {
+  color: #2776DF;
+  background: rgba(39, 118, 223, 0.0622);
+}
+.startedscreen .welscreenwrap .screenstartwrap .timewrap .timestandard .standardlist .mCustomScrollBox .mCSB_container {
+  margin: 0;
+}
+.startedscreen .welscreenwrap .screenstartwrap .timewrap .timestandard .standardlist .mCSB_scrollTools {
+  width: 6px;
+}
+.startedscreen .welscreenwrap .screenstartwrap .timewrap .timestandard .standardlist .mCSB_scrollTools .mCSB_dragger .mCSB_dragger_bar {
+  width: 6px;
+  background: #0067b8;
+}
+.startedscreen .welscreenwrap .screenstartwrap .timewrap .timestandard .standardlist .mCSB_scrollTools .mCSB_draggerRail {
+  width: 6px;
+  background: #F1F3F4;
+}
+@media (max-width: 575px) {
+  .startedscreen .welscreenwrap .screenstartwrap .timewrap .timestandard {
+    width: 100%;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .timewrap p {
+  margin: 0;
+  font-weight: 500;
+  font-size: 1.4rem;
+  color: rgba(15, 20, 37, 0.44);
+  font-family: "Poppins", sans-serif;
+}
+.startedscreen .welscreenwrap .screenstartwrap .timewrap .willdoit {
+  margin: 0;
+  font-weight: 500;
+  font-size: 1.4rem;
+  text-decoration: none;
+  color: rgba(15, 20, 37, 0.44);
+  font-family: "Poppins", sans-serif;
+}
+@media (max-width: 991px) {
+  .startedscreen .welscreenwrap .screenstartwrap .timewrap {
+    margin-top: 2rem;
+  }
+}
+.startedscreen .welscreenwrap .screenstartwrap .timewrap.active .timestandard {
+  opacity: 1;
+  visibility: visible;
+  display: block;
+}
+.startedscreen .welscreenwrap .screenstartwrap .slideline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.startedscreen .welscreenwrap .screenstartwrap .slideline a {
+  width: 1.6rem;
+  height: 0.6rem;
+  margin: 0 0.6rem 0 0;
+  border-radius: 5.5rem;
+  background: rgba(15, 20, 37, 0.06);
+}
+.startedscreen .welscreenwrap .screenstartwrap .slideline a:last-child {
+  margin-right: 0;
+}
+.startedscreen .welscreenwrap .screenstartwrap .slideline a.active {
+  width: 2.6rem;
+  background: #2776DF;
+}
+.startedscreen .welscreenwrap .screenstartwrap .zc-btn.zc-btn-border {
+  border: 1px solid #DDE2EA;
+}
+.startedscreen .welscreenwrap .screenstartwrap .zc-btn.zc-btn-border:hover {
+  color: #2776DF;
+  border-color: #2776DF;
+}
+.startedscreen .welscreenwrap .screenstartwrap .zc-btn.zc-btn-border:hover svg path {
+  stroke: #2776DF;
+  transition: 0.3s all ease-in-out;
+}
+
+.previewflow {
+  padding: 2rem;
+  min-height: 100vh;
+  position: fixed;
+  background-size: cover;
+  background-color: #F4F8FB;
+  background-repeat: no-repeat;
+  background-image: url(../images/workflowbg.png);
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 999999;
+}
+.previewflow .flowclose {
+  top: -0.3rem;
+  right: -6rem;
+  z-index: 9999;
+  position: absolute;
+}
+.previewflow .flowclose .removeicon {
+  width: 3.2rem;
+  height: 3.2rem;
+  display: flex;
+  align-items: center;
+  border-radius: 100%;
+  justify-content: center;
+  background: rgba(15, 20, 37, 0.05);
+}
+.previewflow .flowclose .removeicon:hover {
+  background: rgba(15, 20, 37, 0.07);
+}
+@media (max-width: 991px) {
+  .previewflow .flowclose {
+    top: 1rem;
+    right: 1rem;
+  }
+}
+@media (max-width: 991px) {
+  .previewflow {
+    background-size: cover;
+  }
+}
+@media (max-width: 991px) {
+  .previewflow .starttable {
+    max-height: calc(100vh - 200px);
+    overflow-y: auto;
+  }
+}
+
+.previewuploading {
+  margin: auto;
+  padding: 2rem 0;
+  max-width: 80rem;
+  width: 100%;
+  position: relative;
+  background: #FFFFFF;
+  border-radius: 1.2rem;
+  border: 0.1rem solid #DDE2EA;
+}
+@media (min-width: 768px) and (max-width: 991px) {
+  .previewuploading {
+    padding-top: 4rem;
+  }
+}
+@media (max-width: 991px) {
+  .previewuploading {
+    width: 100%;
+    padding: 1rem 0;
+    max-width: 100%;
+  }
+}
+.previewuploading .previewsearch {
+  display: flex;
+  padding: 0 2rem;
+  align-items: center;
+  margin-bottom: 1.6rem;
+}
+@media (max-width: 991px) {
+  .previewuploading .previewsearch {
+    flex-wrap: wrap;
+  }
+}
+.previewuploading .previewsearch h2 {
+  margin: 0;
+  font-weight: 500;
+  color: #000000;
+  font-size: 2.2rem;
+  line-height: 3.3rem;
+  font-family: "Poppins", sans-serif;
+}
+@media (max-width: 991px) {
+  .previewuploading .previewsearch h2 {
+    font-size: 1.6rem;
+  }
+}
+.previewuploading .previewsearch p {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.8rem;
+  color: rgba(15, 20, 37, 0.55);
+  font-family: "Poppins", sans-serif;
+}
+.previewuploading .previewsearch .searchbox .btn-search {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.previewuploading .previewsearch .searchbox .form-control {
+  height: 3.2rem;
+  padding-left: 3.5rem;
+  border-radius: 0.4rem;
+  border: 1px solid #DDE2EA;
+}
+.previewuploading .previewsearch .searchbox .form-control:focus, .previewuploading .previewsearch .searchbox .form-control:hover {
+  border-color: #acc8fb;
+}
+.previewuploading .previewsearch .previewright {
+  margin-left: auto;
+}
+@media (max-width: 991px) {
+  .previewuploading .previewsearch .previewright {
+    width: 100%;
+    margin-top: 1rem;
+  }
+}
+.previewuploading .startcontinue {
+  display: flex;
+  margin-top: 1.6rem;
+  justify-content: center;
+}
+@media (max-width: 991px) {
+  .previewuploading .startcontinue {
+    margin-top: 1rem;
+  }
+}
+.previewuploading .startcontinue .zc-btn {
+  display: flex;
+  height: 4.2rem;
+  color: #FFFFFF;
+  font-weight: 500;
+  font-size: 1.4rem;
+  padding: 0 3.2rem;
+  background: #2776DF;
+  line-height: 4.6rem;
+  border-radius: 0.8rem;
+  text-decoration: none;
+  box-shadow: inset 0px -33px 4px rgba(0, 0, 0, 0.04);
+}
+.previewuploading .startcontinue .zc-btn:hover {
+  background: #0665C7;
+}
+
+@media (max-width: 991px) {
+  .starttable {
+    display: block;
+    overflow-x: auto;
+  }
+}
+.starttable.lastborder table tr:last-child td {
+  border-bottom: 0.1rem solid #DDE2EA;
+}
+.starttable table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: "Poppins", sans-serif;
+}
+@media (min-width: 767px) {
+  .starttable table.tbbodyscroll {
+    table-layout: fixed;
+  }
+  .starttable table.tbbodyscroll thead {
+    position: relative;
+  }
+  .starttable table.tbbodyscroll thead tr {
+    display: block;
+    position: relative;
+  }
+  .starttable table.tbbodyscroll thead tr th {
+    min-width: 215px;
+    width: 33.33%;
+  }
+  .starttable table.tbbodyscroll thead tr th.tablecheck {
+    min-width: 1px;
+    width: 2rem;
+  }
+  .starttable table.tbbodyscroll tbody {
+    display: block;
+    overflow-y: auto;
+    width: 100%;
+    overflow-x: hidden;
+    max-height: calc(100vh - 250px);
+  }
+  .starttable table.tbbodyscroll tbody::-webkit-scrollbar {
+    width: 6px;
+  }
+  .starttable table.tbbodyscroll tbody::-webkit-scrollbar-track {
+    background: #ffffff;
+  }
+  .starttable table.tbbodyscroll tbody::-webkit-scrollbar-thumb {
+    background: #f1f3f4;
+    border-radius: 10px;
+    border: 0px solid #ffffff;
+  }
+  .starttable table.tbbodyscroll tbody .mCSB_inside > .mCSB_container {
+    margin-right: 0;
+  }
+  .starttable table.tbbodyscroll tbody .mCSB_scrollTools {
+    margin: 0.6rem;
+  }
+  .starttable table.tbbodyscroll tbody .mCSB_scrollTools .mCSB_draggerRail {
+    background: #f1f3f4;
+    width: 6px;
+  }
+  .starttable table.tbbodyscroll tbody .mCSB_scrollTools .mCSB_dragger .mCSB_dragger_bar {
+    background-color: rgba(15, 20, 37, 0.33);
+    width: 6px;
+  }
+  .starttable table.tbbodyscroll tbody td {
+    min-width: 215px;
+    width: 33.33%;
+  }
+  .starttable table.tbbodyscroll tbody td.tablecheck {
+    min-width: 1px;
+    width: 2rem;
+  }
+}
+.starttable table thead tr:hover {
+  background: transparent;
+}
+.starttable table tr {
+  transition: ease-in-out 0.3s;
+}
+.starttable table tr:hover {
+  background: #F4F8FB;
+}
+.starttable table tr:hover .actionwrap .user-delate {
+  opacity: 1;
+  visibility: visible;
+}
+.starttable table tr:last-child td {
+  border-bottom: none;
+}
+.starttable table tr .tablecheck {
+  width: 2rem;
+  min-width: 1px;
+  padding-right: 0;
+}
+.starttable table tr .tablecheck .zc-checkboxwrap {
+  display: inline-block;
+}
+.starttable table tr .tablecheck .zc-checkboxwrap .md-checkbox label {
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-left: 1.6rem;
+}
+.starttable table tr .tablecheck .zc-checkboxwrap .md-checkbox label:after, .starttable table tr .tablecheck .zc-checkboxwrap .md-checkbox label:before {
+  left: 0;
+  top: 0.1rem;
+}
+@media (max-width: 575px) {
+  .starttable table tr .tablecheck .zc-checkboxwrap .md-checkbox label:after, .starttable table tr .tablecheck .zc-checkboxwrap .md-checkbox label:before {
+    top: -0.1rem;
+  }
+}
+.starttable table tr th {
+  border: 0;
+  text-align: left;
+  font-weight: 400;
+  font-size: 1.4rem;
+  line-height: 2.1rem;
+  padding: 1rem 2.1rem;
+  color: rgba(15, 20, 37, 0.66);
+  font-family: "Poppins", sans-serif;
+  background: rgba(15, 20, 37, 0.02);
+  border-bottom: 0.1rem solid #DDE2EA;
+}
+.starttable table tr th.tdgapspace {
+  padding-left: 1rem;
+}
+@media (max-width: 991px) {
+  .starttable table tr th {
+    padding: 1rem;
+    white-space: nowrap;
+  }
+}
+.starttable table tr td {
+  border: 0;
+  color: #0F1425;
+  font-weight: 400;
+  font-size: 1.4rem;
+  line-height: 2.1rem;
+  padding: 1.1rem 2.1rem;
+  border-bottom: 1px solid #DDE2EA;
+  font-family: "Poppins", sans-serif;
+}
+.starttable table tr td.actionwrap .iconaction {
+  display: flex;
+  position: relative;
+  justify-content: flex-end;
+}
+.starttable table tr td.actionwrap .iconaction:hover .vector-tootip {
+  display: block;
+}
+.starttable table tr td.actionwrap .iconaction .vector-tootip {
+  margin-top: 0.5rem;
+  line-height: normal;
+  left: 50% !important;
+  transform: translateX(-50%);
+}
+.starttable table tr td.actionwrap .user-delate {
+  opacity: 0;
+  display: flex;
+  width: 3.2rem;
+  height: 3.2rem;
+  color: #0F1425;
+  visibility: hidden;
+  cursor: pointer;
+  text-align: center;
+  align-items: center;
+  border-radius: 100%;
+  text-decoration: none;
+  background: transparent;
+  justify-content: center;
+  transition: ease-in-out 0.3s;
+}
+.starttable table tr td.actionwrap .user-delate:hover {
+  background: rgba(255, 136, 136, 0.1);
+}
+.starttable table tr td.actionwrap .user-delate:hover i svg path {
+  stroke: #FF8888;
+  transition: ease-in-out 0.3s;
+}
+.starttable table tr td.tdgapspace {
+  padding-left: 1rem;
+}
+.starttable table tr td .usertyps {
+  display: flex;
+  align-items: center;
+}
+.starttable table tr td .usertyps .userfigure {
+  display: flex;
+  width: 2.8rem;
+  height: 2.8rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 100%;
+  align-items: center;
+  margin: 0 1.2rem 0 0;
+  justify-content: center;
+  text-transform: uppercase;
+  font-family: "Poppins", sans-serif;
+}
+.starttable table tr td .usertyps .userfigure.purpalbox {
+  color: #391A87;
+  background: #E0D7FD;
+}
+.starttable table tr td .usertyps .userfigure.cyanbox {
+  color: #1B3943;
+  background: #A6D6E2;
+}
+.starttable table tr td .usertyps .userfigure.yellowbox {
+  color: #684E07;
+  background: #FDEDC1;
+}
+.starttable table tr td .usertyps .userfigure.pinkbox {
+  color: #EA467A;
+  background: #F9DFE7;
+}
+.starttable table tr td .usertyps h3 {
+  margin: 0;
+  font-weight: 400;
+  color: #0F1425;
+  font-size: 1.4rem;
+  line-height: 2.1rem;
+  font-family: "Poppins", sans-serif;
+}
+@media (max-width: 991px) {
+  .starttable table tr td .usertyps h3 {
+    font-size: 1.3rem;
+  }
+}
+.starttable table tr td .usertyps .admiwrap {
+  font-size: 1.2rem;
+  line-height: 1.8rem;
+  color: rgba(15, 20, 37, 0.44);
+}
+@media (max-width: 991px) {
+  .starttable table tr td {
+    padding: 1rem;
+    font-size: 1.3rem;
+    white-space: nowrap;
+  }
+}
+
+/*new */
+.getting-started-slider {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+}
+.getting-started-slider .slider__holder {
+  position: relative;
+  width: 100%;
+  max-width: 54rem;
+  margin: 0 auto;
+}
+@media (max-width: 991px) {
+  .getting-started-slider .slider__holder {
+    margin-top: 2rem;
+  }
+}
+.getting-started-slider .slider__holder .card {
+  position: relative;
+  display: block;
+  transition: ease-in-out 0.3s;
+}
+.getting-started-slider .slider__holder .card.slider__item {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  opacity: 1;
+  cursor: pointer;
+}
+.getting-started-slider .slider__holder .card.slider__item .shadowpartview {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  top: 0;
+  display: none;
+}
+.getting-started-slider .slider__holder .card.slider__item.slider__item--1.done {
+  z-index: 1;
+  margin-top: 1.5rem;
+  transform: translateX(-85px) scale(0.85);
+}
+.getting-started-slider .slider__holder .card.slider__item.slider__item--1.done .shadowpartview {
+  display: block;
+}
+@media (max-width: 767px) {
+  .getting-started-slider .slider__holder .card.slider__item.slider__item--1.done {
+    transform: translateX(0px) scale(0.7);
+    transform-origin: center top;
+  }
+}
+.getting-started-slider .slider__holder .card.slider__item.slider__item--2 {
+  z-index: 1;
+  transform: translateX(85px) scale(0.85);
+  pointer-events: none;
+}
+@media (max-width: 767px) {
+  .getting-started-slider .slider__holder .card.slider__item.slider__item--2 {
+    transform: translateX(0px) scale(0.7);
+    transform-origin: center top;
+  }
+}
+.getting-started-slider .slider__holder .card.slider__item.slider__item--2.active {
+  position: relative;
+  z-index: 2;
+  transform: translate(0) scale(1);
+  pointer-events: all;
+}
+.getting-started-slider .slider__holder .card.slider__item.slider__item--2.active .secondview {
+  padding-bottom: 2.4rem;
+}
+@media (max-width: 767px) {
+  .getting-started-slider .slider__holder .card.slider__item.slider__item--2.active .secondview {
+    padding-top: 1.5rem;
+  }
+}
+.getting-started-slider .slider__holder .card.slider__item.slider__item--2.active .thirdview {
+  padding-bottom: 2.4rem;
+}
+@media (max-width: 767px) {
+  .getting-started-slider .slider__holder .card.slider__item.slider__item--2.active .thirdview {
+    height: 100%;
+    padding-top: 1.5rem;
+  }
+}
+.getting-started-slider .slider__holder .card.slider__item.slider__item--2.active .fourthview {
+  height: 100%;
+}
+.getting-started-slider .slider__holder .card.active {
+  position: relative;
+  z-index: 2;
+  transform: translate(0) scale(1);
+}
+
+.upper-group .form-control,
+.no-upper-group .form-control {
+  height: 4.8rem;
+}
+@media (max-width: 991px) {
+  .upper-group .form-control,
+  .no-upper-group .form-control {
+    font-size: 1.3rem;
+  }
+}
+.upper-group .SumoSelect,
+.no-upper-group .SumoSelect {
+  height: 4.8rem;
+}
+@media (max-width: 991px) {
+  .upper-group .SumoSelect .CaptionCont > span,
+  .no-upper-group .SumoSelect .CaptionCont > span {
+    font-size: 1.3rem;
+  }
+}
+
+.mobile-fields .countrycode .SumoSelect {
+  height: 4.8rem;
+}
+
+.inforight {
+  position: relative;
+}
+.inforight .infopt {
+  position: absolute;
+  right: 1.6rem;
+  top: 0;
+  height: 4.8rem;
+  display: flex;
+  align-items: center;
+}
+.inforight .infopt .infocricle {
+  width: 16px;
+  height: 16px;
+  background: #DDE2EA;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.inforight .infopt .infocricle:hover {
+  background: #c9cdd4;
+}/*# sourceMappingURL=onboarding.css.map */
