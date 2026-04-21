@@ -5,11 +5,8 @@ import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.List;
 
-import jakarta.validation.constraints.NotNull;
-
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
-import org.springframework.stereotype.Component;
 import org.springframework.web.multipart.MultipartFile;
 
 import com.amazonaws.services.s3.AmazonS3;
@@ -27,7 +24,6 @@ import com.vector.ui.commons.util.TimeUtils;
 // @Component
 public class AwsS3StorageService {
 
-    @NotNull
     @Value("${vector.aws-s3.bucket}")
     private String s3Bucket;
 

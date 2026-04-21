@@ -149,7 +149,7 @@
                                                               </#if>
                                                           </#list>
                                                           <span>
-                                                              ${template.updatedAt?datetime}
+                                                              ${(template.updatedAt?datetime)!''}
                                                           </span>
                                                       </h3>
                                                   </div>

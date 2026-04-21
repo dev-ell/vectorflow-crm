@@ -9,7 +9,6 @@ import com.vector.ui.commons.dto.BaseDTO;
 import com.vector.ui.commons.enums.ModuleType;
 import com.vector.ui.commons.enums.RefType;
 
-import jakarta.validation.constraints.NotBlank;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
 import lombok.NoArgsConstructor;
@@ -25,7 +24,6 @@ public class ModuleDTO extends BaseDTO {
     @JsonProperty("referenceId")
     private Long referenceId;
 
-    @NotBlank(message = "Label is mandatory!")
     @JsonProperty("label")
     private String label;
 

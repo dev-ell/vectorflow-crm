@@ -227,7 +227,7 @@
                                             <div class="leadiner">
                                                 <figure class="navybluedate">${getNameLetters(getUserName(job.createdBy))}</figure>
                                                 <div class="leadname">
-                                                    <h3>${getUserName(job.createdBy)} - <span>${job.createdAt?datetime}</span></h3>
+                                                    <h3>${getUserName(job.createdBy)!''} - <span>${(job.createdAt?datetime)!''}</span></h3>
                                                 </div>
                                             </div>
                                         </td>

@@ -34,7 +34,7 @@
                               <tr class="mainRow tr-layout-${layout.id?c}" tr-layout-id-attr='${layout.id?c}'>
                                  <td class="layout-nmae"><span class="tdname"><a
                                           href="/settings/module/${selectedModuleId?c}/layout/${layout.id?c}">
-                                          ${layout.label}
+                                          ${layout.label!''}
                                        </a></span>
                                     <#--  <#if layout?index==0>
                                        <span class="zc-defaulttag">Default</span>
@@ -101,7 +101,7 @@
                                                 </#if>
                                              </#list>
                                              <span>
-                                                ${layout.updatedAt?datetime}
+                                                <#if layout.updatedAt??>${layout.updatedAt?datetime}<#else>N/A</#if>
                                              </span>
                                           </h3>
                                        </div>
@@ -127,7 +127,7 @@
                                        <div class="btnsubmenu">
                                           <ul>
                                              <li
-                                                oncLick="crm.module.layout.renameLayout('${layout.label}','${layout.id?c}', '${layout.moduleId?c}')">
+                                                oncLick="crm.module.layout.renameLayout('${layout.label!''}','${layout.id?c}', '${layout.moduleId?c}')">
                                                 <a href="javascript:void(0);" class="renamelayoutclk"><i>
                                                       <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
                                                          xmlns="http://www.w3.org/2000/svg">
@@ -163,7 +163,7 @@
                                                    </i>Clone Form</a>
                                              </li>
                                              <li
-                                                oncLick="crm.module.layout.populateLayoutPermissions('${layout.id?c}','${layout.label}', '${layout.moduleId?c}')">
+                                                oncLick="crm.module.layout.populateLayoutPermissions('${layout.id?c}','${layout.label!''}', '${layout.moduleId?c}')">
                                                 <a href="#" class="layoutpermissionlclk"><i>
                                                       <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
                                                          xmlns="http://www.w3.org/2000/svg">
@@ -337,7 +337,7 @@
                               <select id="selected-layout-to-clone" class="custom-new-select" name="cloneLayoutId">
                                  <#list layoutsList as layout>
                                     <option value=${layout.id?c}>
-                                       ${layout.label}
+                                       ${layout.label!''}
                                     </option>
                                  </#list>
                               </select>

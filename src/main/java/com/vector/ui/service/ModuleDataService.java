@@ -11,14 +11,13 @@ import java.util.Map.Entry;
 import java.util.Objects;
 import java.util.Set;
 
-import jakarta.validation.constraints.NotNull;
-
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
 
 import com.amazonaws.jmespath.InvalidTypeException;
+import com.vector.ui.aws.client.AwsS3StorageService;
 import com.vector.ui.commons.dto.UserDTO;
 import com.vector.ui.commons.dto.module.BulkDocImportDTO;
 import com.vector.ui.commons.dto.module.DocumentImportJobDTO;
@@ -38,7 +37,6 @@ import com.vector.ui.commons.enums.ViewType;
 import com.vector.ui.commons.util.TimeIntervalGranularity;
 import com.vector.ui.commons.util.TimeUtils;
 import com.vector.ui.commons.util.workflow.OrganizationEncryptorDecryptor;
-import com.vector.ui.aws.client.AwsS3StorageService;
 import com.vector.ui.conf.feign.ApiServerFeignClient;
 import com.vector.ui.conf.feign.WorkflowBuilderFeignClient;
 import com.vector.ui.producer.module.data.ModuleDataProducer;
@@ -118,7 +116,7 @@ public class ModuleDataService {
         return Collections.emptyList();
     }
 
-    public List<LayoutDTO> getLayoutsForModuleId(@NotNull Long moduleId) {
+    public List<LayoutDTO> getLayoutsForModuleId( Long moduleId) {
         return apiServerFiegnClient.getAllLayoutsByModuleId(moduleId).getBody();
     }
 

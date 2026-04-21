@@ -40,8 +40,6 @@ import com.vector.ui.service.comparator.ModuleDataAccessGroupsService;
 
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
-import jakarta.validation.constraints.NotNull;
-import jakarta.validation.constraints.Positive;
 import lombok.extern.slf4j.Slf4j;
 
 @Slf4j
@@ -66,7 +64,7 @@ public class ModuleSettingController extends BaseController {
 
     @GetMapping(value = "/{moduleId}/layout-by-industry")
     public void createNewLayoutByIndustryType(HttpServletRequest request, HttpServletResponse response,
-            @NotNull @PathVariable Long moduleId) throws IOException {
+             @PathVariable Long moduleId) throws IOException {
 
         // Add check to confirm that the user's orgId = module.orgId
         List<LayoutDTO> layouts = moduleSettingService.getLayoutsForModuleId(moduleId);
@@ -82,7 +80,7 @@ public class ModuleSettingController extends BaseController {
 
     @PostMapping(value = "/{moduleId}/layout", consumes = MediaType.APPLICATION_FORM_URLENCODED_VALUE)
     public void createNewLayoutByLayoutId(HttpServletRequest request, HttpServletResponse response,
-            @NotNull @PathVariable Long moduleId,
+             @PathVariable Long moduleId,
             LayoutDTO layoutDTO) throws IOException {
 
         Long layoutId = moduleSettingService.createLayoutByCloning(moduleId, layoutDTO);
@@ -120,7 +118,7 @@ public class ModuleSettingController extends BaseController {
 
     @GetMapping(value = "/{moduleId}/layouts")
     public ModelAndView getLayoutsByModuleId(HttpServletRequest request, HttpServletResponse response,
-            @NotNull @PathVariable Long moduleId)
+             @PathVariable Long moduleId)
             throws IOException {
         log.info("Fetching layouts for module Id : {}", moduleId);
         Long orgId = getUserDetails().getOrganizationDetails().getId();
@@ -145,7 +143,7 @@ public class ModuleSettingController extends BaseController {
 
     @GetMapping(value = "/{moduleId}/fields")
     public ModelAndView getFieldsByModuleId(HttpServletRequest request, HttpServletResponse response,
-            @NotNull @PathVariable Long moduleId) {
+             @PathVariable Long moduleId) {
 
         log.info("Fetching all fields for module id : {}", moduleId);
         Long orgId = getUserDetails().getOrganizationDetails().getId();
@@ -169,7 +167,7 @@ public class ModuleSettingController extends BaseController {
 
     @GetMapping(value = "/{moduleId}/field-permissions")
     public ModelAndView getFieldPermissionsByModuleId(HttpServletRequest request, HttpServletResponse response,
-            @NotNull @PathVariable Long moduleId) throws Exception {
+             @PathVariable Long moduleId) throws Exception {
 
         log.info("Request to get field permissions list received");
         Long orgId = getUserDetails().getOrganizationDetails().getId();
@@ -193,8 +191,8 @@ public class ModuleSettingController extends BaseController {
 
     @GetMapping(value = "/{moduleId}/layout/{layoutId}")
     public ModelAndView getLayoutById(HttpServletRequest request, HttpServletResponse response,
-            @NotNull @PathVariable Long moduleId,
-            @NotNull @PathVariable Long layoutId) throws Exception {
+             @PathVariable Long moduleId,
+             @PathVariable Long layoutId) throws Exception {
 
         UserDTO userDetails = getUserDetails();
         Long orgId = userDetails.getOrganizationDetails().getId();
@@ -232,7 +230,7 @@ public class ModuleSettingController extends BaseController {
     }
 
     @GetMapping(value = "/{moduleId}/field-dependencies")
-    public ModelAndView getFieldDependenciesByModuleId(@NotNull @PathVariable Long moduleId) throws Exception {
+    public ModelAndView getFieldDependenciesByModuleId( @PathVariable Long moduleId) throws Exception {
 
         log.info("Request to get field dependencies for module id: {} list received", moduleId);
         UserDTO userDetails = getUserDetails();
@@ -267,10 +265,10 @@ public class ModuleSettingController extends BaseController {
     }
 
     @GetMapping(value = "/{moduleId}/field-dependency/create")
-    public ModelAndView getCreateFieldDependencyModel(@Positive @NotNull @PathVariable Long moduleId,
-            @Positive @NotNull @RequestParam("layoutId") Long layoutId,
-            @Positive @NotNull @RequestParam("parentField") Long parentFieldId,
-            @Positive @NotNull @RequestParam("childField") Long childFieldId) throws Exception {
+    public ModelAndView getCreateFieldDependencyModel(@PathVariable Long moduleId,
+            @RequestParam("layoutId") Long layoutId,
+            @RequestParam("parentField") Long parentFieldId,
+            @RequestParam("childField") Long childFieldId) throws Exception {
 
         UserDTO userDetails = getUserDetails();
         Long orgId = userDetails.getOrganizationDetails().getId();
@@ -336,8 +334,8 @@ public class ModuleSettingController extends BaseController {
     }
 
     @GetMapping(value = "/{moduleId}/field-dependency/{dependencyId}/edit")
-    public ModelAndView getFieldDependencyEditModel(@Positive @NotNull @PathVariable("dependencyId") Long dependencyId,
-            @Positive @NotNull @PathVariable("moduleId") Long moduleId) throws Exception {
+    public ModelAndView getFieldDependencyEditModel(@PathVariable("dependencyId") Long dependencyId,
+            @PathVariable("moduleId") Long moduleId) throws Exception {
 
         UserDTO userDetails = getUserDetails();
         Long orgId = userDetails.getOrganizationDetails().getId();

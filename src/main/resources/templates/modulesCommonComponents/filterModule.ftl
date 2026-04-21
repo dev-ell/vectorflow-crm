@@ -11,9 +11,9 @@
             </div>
             <div class="zc-popup-form">
                 <div class="filters-info">
-                    <h2><#list modulesList as module><#if module.id == moduleId>${module.label}</#if></#list> Information</h2>
+                    <h2><#list modulesList![] as module><#if module.id == moduleId>${module.label}</#if></#list> Information</h2>
                     <ul>
-                        <#list systemDefinedFields as virtualIdentifier, field>
+                        <#list systemDefinedFields!{} as virtualIdentifier, field>
                             <li class="filter-checkbox">
                                 <div class="zc-checkboxwrap">
                                     <div class="md-checkbox">
@@ -133,7 +133,7 @@
                                         <div class="zc-SumoSelect sumoselect-period">
                                             <span class="periodtag">Value</span>
                                             <div class="form-group">
-                                                <#if field.isSystemDefined == true>
+                                                <#if (field.isSystemDefined!false) == true>
                                                     <#if field.label=="Assigned To" || field.label=="Created By" || field.label=="Updated By">
                                                         <select class="custom-new-select filterValue">
                                                             <#list users as key, value>
@@ -167,14 +167,14 @@
                                                         </#if>
                                                         <#if fieldDataType=="single_select">
                                                             <select class="custom-new-select filterValue">
-                                                                <#list field.fieldConf.listOfOptions as option>
+                                                                <#list (field.fieldConf.listOfOptions)![] as option>
                                                                     <option value="${option}">${option}</option>
                                                                 </#list>
                                                             </select>
                                                         </#if>
                                                         <#if fieldDataType=="multi_select">
                                                             <select class="custom-new-select filterValue">
-                                                                <#list field.fieldConf.listOfOptions as option>
+                                                                <#list (field.fieldConf.listOfOptions)![] as option>
                                                                     <option value="${option}">${option}</option>
                                                                 </#list>
                                                             </select>
@@ -199,13 +199,13 @@
 </div>
 <#function getFieldDataType field>
     <#local dataTypeOfField="">
-    <#assign fieldType=field.fieldConf.type>
-    <#assign virtualIdentifier=field.virtualIdentifier>
+    <#assign fieldType=(field.fieldConf.type)!"">
+    <#assign virtualIdentifier=(field.virtualIdentifier)!"">
     <#if fieldType=="single_line" || fieldType=="multi_line" || fieldType=="email" || fieldType=="url">
         <#local dataTypeOfField="string">
     <#elseif fieldType=="mobile" || fieldType=="integer" || fieldType=="percent" || fieldType=="decimal" || fieldType=="currency">
         <#local dataTypeOfField="number">
-    <#elseif field=="createdAt" || field=="AssignedAt" || field=="UpdatedAt" || fieldType=="date" || fieldType=="date_time">
+    <#elseif virtualIdentifier=="createdAt" || virtualIdentifier=="AssignedAt" || virtualIdentifier=="UpdatedAt" || fieldType=="date" || fieldType=="date_time">
         <#local dataTypeOfField="date">
     <#elseif fieldType=="checkbox">
         <#local dataTypeOfField="boolean">

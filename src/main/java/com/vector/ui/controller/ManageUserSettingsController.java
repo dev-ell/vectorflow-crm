@@ -1,15 +1,11 @@
 package com.vector.ui.controller;
-import com.vector.ui.commons.dto.UserDTO;
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.NoSuchElementException;
 import java.util.Objects;
 
-import jakarta.servlet.http.HttpServletResponse;
-
-import org.apache.commons.collections4.CollectionUtils;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.util.CollectionUtils;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -17,6 +13,7 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.servlet.ModelAndView;
 
+import com.vector.ui.commons.dto.UserDTO;
 import com.vector.ui.commons.dto.module.LayoutDTO;
 import com.vector.ui.commons.dto.module.ModuleDTO;
 import com.vector.ui.commons.dto.module.data.ModuleDataDTO;
@@ -31,6 +28,7 @@ import com.vector.ui.service.VectorWebAPIService;
 import com.vector.ui.service.comparator.ModuleDataAccessGroupsService;
 import com.vector.ui.util.Constants;
 
+import jakarta.servlet.http.HttpServletResponse;
 import lombok.extern.slf4j.Slf4j;
 
 @RestController
@@ -105,7 +103,7 @@ public class ManageUserSettingsController extends BaseController {
         ModelAndView editUserModelView = new ModelAndView("/modulesCommonComponents/userExtendedForm");
         UserDTO userDetails = getUserDetails();
         Long orgId = userDetails.getDefaultOrgId();
-        Long userRoleId = (CollectionUtils.isNotEmpty(userDetails.getRoles())) ? userDetails.getRoles().get(0).getId() : null;
+        Long userRoleId = (!org.springframework.util.CollectionUtils.isEmpty(userDetails.getRoles())) ? userDetails.getRoles().get(0).getId() : null;
 
         List<ModuleDTO> modulesList = moduleSettingService.getAllModulesByOrganizationId(orgId);
         ModuleDTO moduleDTO = modulesList.stream().filter(e -> e.getType().equals(ModuleType.USER)).findFirst().get();
@@ -133,10 +131,11 @@ public class ManageUserSettingsController extends BaseController {
 
         List<ModuleAssociationData> associationsOfModuleData = moduleData.getModuleData();
         List<ModuleDataDTO> associatedDocuments = new ArrayList<>();
-        for (ModuleAssociationData association : CollectionUtils.emptyIfNull(associationsOfModuleData)) {
+        if (!CollectionUtils.isEmpty(associationsOfModuleData)) {
+        for (ModuleAssociationData association : associationsOfModuleData) {
             ModuleDataDTO doc = moduleServiceUI.getModuleDataById(association.getDocId(), moduleId);
             associatedDocuments.add(doc);
-        }
+        }}
 
         PageLayoutRenderDTO pageLayoutDTO = moduleSettingService.getPageLayoutById(moduleId, layoutIdForCurrentUser);
         // sorting sections and fields

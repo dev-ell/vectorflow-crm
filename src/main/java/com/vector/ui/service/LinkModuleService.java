@@ -1,7 +1,5 @@
 package com.vector.ui.service;
 
-import jakarta.validation.constraints.NotNull;
-
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
@@ -19,7 +17,7 @@ public class LinkModuleService {
     @Autowired
     private ApiServerFeignClient apiServerFiegnClient;
 
-    public ModuleLinksPageDTO getModuleLinkPageDTO(@NotNull Long organisationId, @NotNull SearchQuery queryObject) {
+    public ModuleLinksPageDTO getModuleLinkPageDTO( Long organisationId,  SearchQuery queryObject) {
         log.info("Fetching list of module links for template id : {}", organisationId);
         return apiServerFiegnClient.getModuleLinksPage(RefType.ORGANIZATION, organisationId, queryObject).getBody();
     }

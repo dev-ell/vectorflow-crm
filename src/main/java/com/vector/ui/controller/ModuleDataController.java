@@ -1,7 +1,4 @@
 package com.vector.ui.controller;
-import com.vector.ui.commons.dto.OrgRole;
-import com.vector.ui.commons.dto.UserDTO;
-
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Iterator;
@@ -12,13 +9,10 @@ import java.util.Map.Entry;
 import java.util.Objects;
 import java.util.stream.Collectors;
 
-import jakarta.validation.Valid;
-import jakarta.validation.constraints.NotNull;
-
-import org.apache.commons.collections4.CollectionUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
+import org.springframework.util.CollectionUtils;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.ModelAttribute;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -29,6 +23,8 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.servlet.ModelAndView;
 
+import com.vector.ui.commons.dto.OrgRole;
+import com.vector.ui.commons.dto.UserDTO;
 import com.vector.ui.commons.dto.module.BulkDocImportDTO;
 import com.vector.ui.commons.dto.module.FieldDTO;
 import com.vector.ui.commons.dto.module.FieldDependencyDTO;
@@ -52,8 +48,8 @@ import com.vector.ui.commons.util.Mappings;
 import com.vector.ui.commons.util.OperatorClassifierUtil;
 import com.vector.ui.service.ModuleDataService;
 import com.vector.ui.service.ModuleSettingService;
-import com.vector.ui.service.WorkflowService;
 import com.vector.ui.service.VectorWebAPIService;
+import com.vector.ui.service.WorkflowService;
 
 import lombok.extern.slf4j.Slf4j;
 
@@ -184,8 +180,8 @@ public class ModuleDataController extends BaseController {
     }
 
     @GetMapping(value = "/layout/{layoutId}")
-    public PageLayoutRenderDTO getLayoutById(@NotNull @PathVariable("moduleId") Long moduleId,
-            @NotNull @PathVariable("layoutId") Long layoutId) {
+    public PageLayoutRenderDTO getLayoutById( @PathVariable("moduleId") Long moduleId,
+             @PathVariable("layoutId") Long layoutId) {
 
         PageLayoutRenderDTO pageLayoutRenderDTO = moduleSettingService.getPageLayoutById(moduleId, layoutId);
         pageLayoutRenderDTO.getLayout().getSections().sort((o1, o2) -> o1.getPosition().compareTo(o2.getPosition()));
@@ -210,10 +206,11 @@ public class ModuleDataController extends BaseController {
 
         List<ModuleAssociationData> associationsOfModuleData = moduleData.getModuleData();
         List<ModuleDataDTO> associatedDocuments = new ArrayList<>();
-        for (ModuleAssociationData association : CollectionUtils.emptyIfNull(associationsOfModuleData)) {
+        if(!CollectionUtils.isEmpty(associationsOfModuleData)) {
+        for (ModuleAssociationData association : associationsOfModuleData) {
             ModuleDataDTO doc = moduleServiceUI.getModuleDataById(association.getDocId(), moduleId);
-            associatedDocuments.add(doc);
-        }
+            associatedDocuments.add(doc);   
+        }}
 
         Map<String, Object> workflowDetails = moduleServiceUI.getWorkflowStates(moduleId, orgId);
         if (!workflowDetails.isEmpty()) {
@@ -471,7 +468,7 @@ public class ModuleDataController extends BaseController {
         List<ModuleDataDTO> modules = moduleServiceUI.getLeadsBySearchQuery(queryObject, moduleId);
 
         Long docCount = null;
-        if (CollectionUtils.isNotEmpty(queryObject.getFilters())) {
+        if (!CollectionUtils.isEmpty(queryObject.getFilters())) {
             docCount = moduleServiceUI.getLeadsCountBySearchQuery(queryObject, moduleId);
         }
 
@@ -628,7 +625,7 @@ public class ModuleDataController extends BaseController {
 
     @PostMapping("/bulk-import")
     public ResponseEntity createBulkImportJob(@PathVariable("moduleId") Long moduleId,
-            @Valid @ModelAttribute BulkDocImportDTO documentImportDTO) throws Exception {
+             @ModelAttribute BulkDocImportDTO documentImportDTO) throws Exception {
         UserDTO userDetails = getUserDetails();
         log.info("Uploading file to temporary folder for userId : {} and orgId : ()", userDetails.getId(),
                 userDetails.getOrganizationDetails().getId());

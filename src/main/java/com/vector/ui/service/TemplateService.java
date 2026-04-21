@@ -13,8 +13,6 @@ import java.util.Map;
 import java.util.Map.Entry;
 import java.util.Objects;
 
-import jakarta.validation.constraints.NotNull;
-
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -28,9 +26,9 @@ import com.vector.ui.commons.dto.module.FieldDTO;
 import com.vector.ui.commons.dto.module.LayoutDTO;
 import com.vector.ui.commons.dto.module.ModuleDTO;
 import com.vector.ui.commons.dto.module.ModuleLinkDTO;
-import com.vector.ui.commons.dto.module.TemplateUsageMappingDTO;
 import com.vector.ui.commons.dto.module.TagDTO;
 import com.vector.ui.commons.dto.module.TemplateAuditLogDTO;
+import com.vector.ui.commons.dto.module.TemplateUsageMappingDTO;
 import com.vector.ui.commons.dto.query.ModuleLinksPageDTO;
 import com.vector.ui.commons.dto.query.SearchQuery;
 import com.vector.ui.commons.dto.workflow.WorkflowBotDTO;
@@ -253,7 +251,7 @@ public class TemplateService {
         }
     }
 
-    public Long createDefaultDraftLayoutForModuleInTemplate(@NotNull Long moduleId, Long templateId) {
+    public Long createDefaultDraftLayoutForModuleInTemplate( Long moduleId, Long templateId) {
         ResponseEntity<Long> respEntity = apiServerFiegnClient.createDraftLayoutByIndustryType(moduleId);
 
         if (!HttpStatus.OK.equals(respEntity.getStatusCode())) {
@@ -312,11 +310,11 @@ public class TemplateService {
         return moduleIdToSharedToRoleIdMap;
     }
 
-    public List<ModuleLinkDTO> getAllModuleLinksForTemplate(@NotNull Long templateId) {
+    public List<ModuleLinkDTO> getAllModuleLinksForTemplate( Long templateId) {
         return apiServerFiegnClient.getAllModuleLinks(RefType.TEMPLATE, templateId).getBody();
     }
 
-    public ModuleLinksPageDTO getModuleLinkPage(@NotNull Long templateId, @NotNull SearchQuery queryObject) {
+    public ModuleLinksPageDTO getModuleLinkPage( Long templateId,  SearchQuery queryObject) {
         log.info("Fetching list of module links for template id : {}", templateId);
         return apiServerFiegnClient.getModuleLinksPage(RefType.TEMPLATE, templateId, queryObject).getBody();
     }
@@ -353,11 +351,11 @@ public class TemplateService {
         return apiServerFiegnClient.getTemplateInEditById(templateId).getBody();
     }
 
-    public Map<String, List<FieldDTO>> getUsedAndUnusedFieldsMap(@NotNull Long moduleId) {
+    public Map<String, List<FieldDTO>> getUsedAndUnusedFieldsMap( Long moduleId) {
         return apiServerFiegnClient.getUsedAndUnusedFieldsMapForTemplateModuleCard(moduleId).getBody();
     }
 
-    public Long getBoldFieldId(@NotNull Long moduleId) {
+    public Long getBoldFieldId( Long moduleId) {
         return apiServerFiegnClient.getBoldFieldIdForDraftModule(moduleId).getBody();
     }
 

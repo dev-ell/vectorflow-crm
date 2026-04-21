@@ -4,7 +4,6 @@ import java.util.Date;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 
-import jakarta.validation.constraints.Positive;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
 import lombok.NoArgsConstructor;
@@ -16,7 +15,6 @@ public class ModuleCardDTO {
 
     protected Long id;
 
-    @Positive(message = "Organization Id cannot be negative!")
     @JsonProperty("organizationId")
     private Long organizationId;
 

@@ -1,6 +1,4 @@
 package com.vector.ui.conf.feign;
-import com.vector.ui.commons.dto.IndustryType;
-
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -47,9 +45,6 @@ import com.vector.ui.commons.util.Mappings;
 import com.vector.ui.conf.feign.conf.ApiServerFeignClientConfig;
 import com.vector.ui.dto.TemplateDTO;
 import com.vector.ui.dto.TemplateObject;
-
-import jakarta.validation.constraints.NotNull;
-import jakarta.validation.constraints.Positive;
 
 @FeignClient(name = "clm-api-server", url = "http://localhost:8000", configuration = ApiServerFeignClientConfig.class, contextId = "clmApiClientV1")
 public interface ApiServerFeignClient {
@@ -228,7 +223,7 @@ public interface ApiServerFeignClient {
 
     @PostMapping(value = Mappings.MODULE_LINKS + "/{referenceId}/page")
     public ResponseEntity<ModuleLinksPageDTO> getModuleLinksPage(@RequestParam RefType scope, @PathVariable("referenceId") Long referenceId,
-            @RequestBody @NotNull SearchQuery query);
+            @RequestBody  SearchQuery query);
 
     @GetMapping(value = Mappings.MODULES + "/{moduleId}/fields-by-type")
     public ResponseEntity<List<FieldDTO>> getAllFieldsByModuleIdAndFieldType(@PathVariable Long moduleId, @RequestParam String fieldType);
@@ -300,7 +295,7 @@ public interface ApiServerFeignClient {
     public ResponseEntity<List<FieldDependencyDTO>> getAllFieldDependenciesByModuleId(@PathVariable("moduleId") Long moduleId);
 
     @GetMapping(value = Mappings.FIELD_DEPENDENCIES + "/{dependencyId}")
-    public ResponseEntity<FieldDependencyDTO> getFieldDependencyById(@Positive @NotNull @PathVariable Long dependencyId);
+    public ResponseEntity<FieldDependencyDTO> getFieldDependencyById(@PathVariable Long dependencyId);
 
     @GetMapping(value = Mappings.FIELD_DEPENDENCIES)
     public ResponseEntity<FieldDependencyDTO> getFieldDependencyByChildFieldAndParentFieldIdAndLayoutId(

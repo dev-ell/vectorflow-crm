@@ -1,6 +1,6 @@
 
 <div class="main-inner crmleadfunnel">
-    <#if stateToModuleMapping?size == 0>
+    <#if (stateToModuleMapping!{})?size == 0>
         <div class="zc-empty-group">
             <div class="img_cont">
                 <img src="/images/empty-chat.png" alt="empty chat">
@@ -12,14 +12,14 @@
         </div>
         <#else>
         <div class="vectorcard-main wheelscroll mscrollspace">
-            <#list stateToModuleMapping as stateId, modules>
+            <#list stateToModuleMapping!{} as stateId, modules>
                 <div class="vectorcardcol">
                     <div class="vectorcardouter">
                         <div class="vectorcardtitle vectorbg3">
                             <div class="vectorcardtooltip">
-                                <#list workflowStates as id, name>
+                                <#list workflowStates!{} as id, name>
                                     <span>
-                                        <#if stateId == id>
+                                        <#if stateId?? && stateId == id>
                                             ${name}
                                         </#if>
                                     </span>
@@ -33,10 +33,10 @@
                                     <span class="vector-tootip">info</span>
                                 </div>
                             </div>
-                            <p>${modules?size} <#list modulesList as module><#if module.id==moduleId>${module.label}<#break></#if></#list></p>
+                             <p>${(modules![])?size} <#list modulesList![] as module><#if module.id==moduleId>${module.label}<#break></#if></#list></p>
                         </div>
-                        <div class="horizental-scroll <#if modules?size == 0>no-leadshorizental</#if>">
-                            <#list modules as module>
+                        <div class="horizental-scroll <#if (modules![])?size == 0>no-leadshorizental</#if>">
+                            <#list modules![] as module>
                                 <#assign fieldCount = 0 >
                                 <#if module.stateId == stateId>
                                     <div class="vectorcard" data-id = "${module.id}">
@@ -248,7 +248,7 @@
             </#if>
         </#list>
     </#if>
-    <#assign fieldType=field.fieldConf.type>
+    <#assign fieldType = (field.fieldConf.type)!"single_line">
     <#assign virtualIdentifier=field.virtualIdentifier>
     <#local keyToFindInData=field.virtualIdentifier>
     <#if fieldType=="mobile">
@@ -270,40 +270,50 @@
     <#if !fieldValue??>
         <#return "">
     </#if>
-    <#if field.fieldConf.type=="date">
+    <#if (field.fieldConf.type)!"" == "date">
         <#return fieldValue?date>
-        <#elseif  field.fieldConf.type=="date_time">
+        <#elseif (field.fieldConf.type)!"" == "date_time">
             <#return fieldValue?datetime("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'")>
         <#else>
             <#return fieldValue>
     </#if>
 </#function>  -->
 <#function changeDateFormat fieldValue field>
-    <#if field.isSystemDefined == true>
-        <#if field.label == "Assigned At" || field.label == "Created At" || field.label == "Updated At" >
-            <#return fieldValue?date?string("dd MMM yyyy")>
-            <#else>
-                <#return fieldValue>
+    <#assign fieldType = (field.fieldConf.type)!"">
+    <#if field.isSystemDefined!false == true>
+        <#if (field.label!"") == "Assigned At" || (field.label!"") == "Created At" || (field.label!"") == "Updated At">
+            <#if fieldValue?has_content>
+                <#return fieldValue?date?string("dd MMM yyyy")>
+            </#if>
+        </#if>
+        <#return fieldValue!"">
+    </#if>
+    
+    <#if fieldType == "date">
+        <#if fieldValue?has_content && (fieldValue?trim != "") && (fieldValue?trim != " ")>
+            <#return fieldValue?datetime("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'")?date?string("dd MMM yyyy")>
+        </#if>
+    <#elseif fieldType == "date_time">
+        <#if fieldValue?has_content>
+            <#return fieldValue?date>
         </#if>
     </#if>
-    <#if field.fieldConf.type=="date" && fieldValue!="" && fieldValue!=" ">
-        <#return fieldValue?datetime("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'")?date?string("dd MMM yyyy")>
-        <#elseif  field.fieldConf.type=="date_time">
-            <#return fieldValue?date>
-        <#else>
-            <#return fieldValue>
-    </#if>
+    <#return fieldValue!"">
 </#function>
 <#macro showInitials usedFields fieldCount usersMap module>
-    <#if usedFields[fieldCount].label=="Assigned To">
+    <#if (usedFields[fieldCount].label!"") == "Assigned To">
         <span class="mail-vector vd-vector">
-            <#list usersMap as key,value>
-                <#if module.assignedTo==key>
-                    <#if ((value?trim!'USER')?last_index_of(' ')) == -1>
-                        ${(value?trim!'USER')[0]}
+            <#list usersMap as key, value>
+                <#if (module.assignedTo!"")?string == key?string>
+                    <#assign userName = (value!"")?trim>
+                    <#if !userName?has_content>
+                        <#assign userName = "USER">
+                    </#if>
+                    <#assign lastSpace = userName?last_index_of(' ')>
+                    <#if lastSpace == -1>
+                        ${userName[0]}
                     <#else>
-                        ${(value?trim!'USER')[0] +
-                        (value?trim!'USER')[(value?trim!'USER')?last_index_of(' ')+1]}
+                        ${userName[0]}${userName[lastSpace + 1]}
                     </#if>
                 </#if>
             </#list>
@@ -311,7 +321,7 @@
     </#if>
 </#macro>
 
-<#assign lastPage= (totalModules/10)?ceiling>
+<#assign lastPage = ((totalModules!0) / 10)?ceiling>
 <script>
     pageObj = {
         currentPage: 1,

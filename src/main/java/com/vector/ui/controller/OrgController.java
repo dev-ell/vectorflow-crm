@@ -1,6 +1,4 @@
 package com.vector.ui.controller;
-import com.vector.ui.commons.dto.UserDTO;
-
 import java.util.Objects;
 
 import org.springframework.beans.factory.annotation.Autowired;
@@ -11,6 +9,7 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.servlet.ModelAndView;
 
+import com.vector.ui.commons.dto.UserDTO;
 import com.vector.ui.commons.dto.org.OrganizationDto;
 import com.vector.ui.commons.util.Mappings;
 import com.vector.ui.service.OrgService;
@@ -18,7 +17,6 @@ import com.vector.ui.service.UserService;
 
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
-import jakarta.validation.Valid;
 
 @RestController
 public class OrgController extends BaseController {
@@ -44,7 +42,7 @@ public class OrgController extends BaseController {
 
     @PostMapping(value = Mappings.Ui.ORG_CREATE)
     public ModelAndView createOrg(HttpServletRequest request, HttpServletResponse response,
-            @Valid @ModelAttribute OrganizationDto orgCreationFormDto, BindingResult bindingResult) throws Exception {
+            @ModelAttribute OrganizationDto orgCreationFormDto, BindingResult bindingResult) throws Exception {
 
         UserDTO userDetails = getUserDetails();
         ModelAndView modelAndView = new ModelAndView("/org/org_create");

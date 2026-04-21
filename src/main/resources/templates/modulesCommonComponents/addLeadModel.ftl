@@ -209,7 +209,7 @@
         </span>
         <select class="custom-new-select dependency-type-field" placeholder="this is a placeholder" data-field-id=${field.id?c} <#if section.moduleId??>disabled</#if>>
             <option value='' class="d-none" selected>Select ${field.label}</option>
-            <#list field.fieldConf.listOfOptions as option>
+            <#list (field.fieldConf.listOfOptions![]) as option>
                 <option value='${option}'>
                     ${option}
                 </option>
@@ -412,7 +412,7 @@
 
 
 <#function isUserPermittedToViewField fieldId>
-    <#list fieldsToShowToUser as field>
+    <#list (fieldsToShowToUser![]) as field>
         <#if (fieldId == field.id)>
              <#return true>
         </#if>
@@ -422,15 +422,15 @@
 
 <#function isUserPermittedToEditField field>
     <#assign emptyList=[]>
-        <#list field.permissions as key, value>
-            <#list value as roleId>
+        <#list (field.permissions!{}) as key, value>
+            <#list (value![]) as roleId>
                 <#if key == 'READ_WRITE'>
                 <#assign emptyList=emptyList+ [roleId]>
                 </#if>
             </#list>
         </#list>
 
-        <#list userDetails.orgRoles as role>
+        <#list (userDetails.orgRoles![]) as role>
             <#if (emptyList?seq_contains(role.id))>
                 <#return true>
             </#if>
@@ -438,6 +438,6 @@
         <#return false>
 </#function>
 <script>
-var moduleId = ${moduleId?c}
-var layoutId = ${layoutId?c}
+var moduleId = ${(moduleId!0)?c}
+var layoutId = ${(layoutId!0)?c}
 </script>

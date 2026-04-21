@@ -99,7 +99,7 @@
                                 </#if>
                               </#list>
                               <span>
-                                ${module.updatedAt?datetime}
+                                <#if module.updatedAt??>${module.updatedAt?datetime}<#else>Never</#if>
                               </span>
                             </h3>
                           </div>

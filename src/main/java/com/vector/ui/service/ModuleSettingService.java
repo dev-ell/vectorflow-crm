@@ -1,6 +1,4 @@
 package com.vector.ui.service;
-import com.vector.ui.commons.dto.IndustryType;
-
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashMap;
@@ -12,9 +10,6 @@ import java.util.Objects;
 import java.util.SortedSet;
 import java.util.TreeSet;
 import java.util.stream.Collectors;
-
-import jakarta.validation.constraints.NotNull;
-import jakarta.validation.constraints.Positive;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
@@ -70,14 +65,14 @@ public class ModuleSettingService {
 
     }
 
-    public List<FieldDTO> getAllFieldsByModuleId(@NotNull Long moduleId) {
+    public List<FieldDTO> getAllFieldsByModuleId( Long moduleId) {
         log.info("Fetching all Fields for module id : {}", moduleId);
         List<FieldDTO> fields = apiServerFiegnClient.getAllFieldsByModuleId(moduleId, false).getBody();
         removeSystemDefinedFields(fields);
         return fields;
     }
 
-    public Map<Long, List<String>> getAllFieldsToLayoutMappings(@NotNull Long moduleId) {
+    public Map<Long, List<String>> getAllFieldsToLayoutMappings( Long moduleId) {
         List<LayoutToFieldMappingDTO> fieldToLayoutsMapping = apiServerFiegnClient.getAllFieldToLayoutMapping(moduleId).getBody();
         if (Objects.nonNull(fieldToLayoutsMapping)) {
             HashMap<Long, List<String>> fieldLayoutsMap = new HashMap<>();
@@ -134,15 +129,15 @@ public class ModuleSettingService {
         return apiServerFiegnClient.getPageLayoutTemplate(moduleId).getBody();
     }
 
-    public List<LayoutDTO> getLayoutsForModuleId(@NotNull Long moduleId) {
+    public List<LayoutDTO> getLayoutsForModuleId( Long moduleId) {
         return apiServerFiegnClient.getAllLayoutsByModuleId(moduleId).getBody();
     }
 
-    public List<LayoutDTO> getDraftLayoutsForModuleId(@NotNull Long moduleId) {
+    public List<LayoutDTO> getDraftLayoutsForModuleId( Long moduleId) {
         return apiServerFiegnClient.getDraftLayoutsForModuleId(moduleId).getBody();
     }
 
-    public Long createDefaultLayoutByIndustryType(@NotNull Long moduleId) {
+    public Long createDefaultLayoutByIndustryType( Long moduleId) {
         ResponseEntity<Long> respEntity = apiServerFiegnClient.createLayoutByIndustryType(moduleId);
 
         if (!HttpStatus.OK.equals(respEntity.getStatusCode())) {
@@ -288,7 +283,7 @@ public class ModuleSettingService {
         return Collections.emptyMap();
     }
 
-    public List<FieldDependencyDTO> getAllFieldDependenciesByModuleId(@NotNull Long moduleId) {
+    public List<FieldDependencyDTO> getAllFieldDependenciesByModuleId( Long moduleId) {
         ResponseEntity<List<FieldDependencyDTO>> responseEntity = apiServerFiegnClient.getAllFieldDependenciesByModuleId(moduleId);
         if (Objects.nonNull(responseEntity)) {
             return responseEntity.getBody();
@@ -296,7 +291,7 @@ public class ModuleSettingService {
         return Collections.emptyList();
     }
 
-    public FieldDependencyDTO getFieldDependencyById(@Positive @NotNull Long dependencyId) {
+    public FieldDependencyDTO getFieldDependencyById(Long dependencyId) {
         ResponseEntity<FieldDependencyDTO> responseEntity = apiServerFiegnClient.getFieldDependencyById(dependencyId);
         if (Objects.nonNull(responseEntity)) {
             return responseEntity.getBody();
@@ -304,8 +299,8 @@ public class ModuleSettingService {
         return null;
     }
 
-    public FieldDependencyDTO checkForCircularDependency(@Positive @NotNull Long childFieldId, @Positive @NotNull Long parentFieldId,
-            @Positive @NotNull Long layoutId) {
+    public FieldDependencyDTO checkForCircularDependency( Long childFieldId,  Long parentFieldId,
+            Long layoutId) {
         ResponseEntity<FieldDependencyDTO> responseEntity = apiServerFiegnClient
                 .getFieldDependencyByChildFieldAndParentFieldIdAndLayoutId(childFieldId, parentFieldId, layoutId);
         if (Objects.nonNull(responseEntity)) {
@@ -314,8 +309,8 @@ public class ModuleSettingService {
         return null;
     }
 
-    public FieldDependencyDTO checkIfParentFieldExistsForAChildField(@Positive @NotNull Long childFieldId,
-            @Positive @NotNull Long layoutId) {
+    public FieldDependencyDTO checkIfParentFieldExistsForAChildField( Long childFieldId,
+            Long layoutId) {
         ResponseEntity<FieldDependencyDTO> responseEntity = apiServerFiegnClient
                 .getFieldDependencyByChildFieldAndParentFieldIdAndLayoutId(childFieldId, null, layoutId);
         if (Objects.nonNull(responseEntity)) {
@@ -324,7 +319,7 @@ public class ModuleSettingService {
         return null;
     }
 
-    public List<FieldDependencyDTO> getAllFieldDependenciesByLayoutId(@Positive @NotNull Long layoutId) {
+    public List<FieldDependencyDTO> getAllFieldDependenciesByLayoutId( Long layoutId) {
         ResponseEntity<List<FieldDependencyDTO>> responseEntity = apiServerFiegnClient.getAllFieldDependenciesByLayoutId(layoutId);
         if (Objects.nonNull(responseEntity)) {
             return responseEntity.getBody();

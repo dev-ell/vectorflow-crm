@@ -8,10 +8,10 @@ import java.util.Map;
 import java.util.Objects;
 import java.util.stream.Collectors;
 
-import org.apache.commons.collections4.CollectionUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+import org.springframework.util.CollectionUtils;
 
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.vector.ui.commons.dto.UserDTO;
@@ -59,7 +59,7 @@ public class WorkflowService {
             modules = templateService.getTemplateModulesByTemplateId(organizationId);
         }
 
-        if (CollectionUtils.isNotEmpty(modules) && CollectionUtils.isNotEmpty(workflows)) {
+        if (!CollectionUtils.isEmpty(modules) && !CollectionUtils.isEmpty(workflows)) {
 
             Map<Long, String> moduleIdToNameMap = modules.stream().collect(Collectors.toMap(ModuleDTO::getId, ModuleDTO::getLabel));
 

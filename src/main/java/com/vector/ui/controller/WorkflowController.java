@@ -1,15 +1,8 @@
 package com.vector.ui.controller;
-import com.vector.ui.commons.dto.UserDTO;
-
 import java.io.IOException;
 import java.util.List;
 import java.util.Objects;
 
-import jakarta.servlet.http.HttpServletRequest;
-import jakarta.servlet.http.HttpServletResponse;
-import jakarta.validation.constraints.NotNull;
-
-import org.apache.catalina.Pipeline;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -18,11 +11,14 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.servlet.ModelAndView;
 
+import com.vector.ui.commons.dto.UserDTO;
 import com.vector.ui.commons.dto.module.ModuleDTO;
 import com.vector.ui.commons.dto.workflow.WorkflowBotDTO;
 import com.vector.ui.service.ModuleSettingService;
 import com.vector.ui.service.WorkflowService;
 
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
 import lombok.extern.slf4j.Slf4j;
 
 @RestController
@@ -78,7 +74,7 @@ public class WorkflowController extends BaseController {
     public ModelAndView openWorkflow(HttpServletRequest request, HttpServletResponse response, @PathVariable("moduleId") Long moduleId,
             @PathVariable("pipelineId") Long workflowId) {
 
-        @NotNull
+        
         Long organizationId = getUserDetails().getOrganizationDetails().getId();
 
         log.info("Going to load integration.js for moduleId: {} with details workflowId: {} ", moduleId, workflowId);

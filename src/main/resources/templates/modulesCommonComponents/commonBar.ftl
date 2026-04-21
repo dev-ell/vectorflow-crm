@@ -140,8 +140,9 @@
                                                                 </#list>
                                                                 <#list fields as field>
                                                                     <#if field.isSystemDefined==false>
-                                                                        <#if field.fieldConf.type !="multi_select" && field.fieldConf.type !="pick_list">
-                                                                            <option value="${field.queryIdentifier!field.virtualAttrId}">
+                                                                        <#assign fType = (field.fieldConf.type)!"default">
+                                                                        <#if fType != "multi_select" && fType != "pick_list">
+                                                                            <option value="${field.queryIdentifier!field.virtualIdentifier}">
                                                                                 ${field.label}
                                                                             </option>
                                                                         </#if>

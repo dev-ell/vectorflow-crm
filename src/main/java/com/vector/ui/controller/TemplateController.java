@@ -52,7 +52,6 @@ import com.vector.ui.service.WorkflowService;
 
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
-import jakarta.validation.constraints.NotNull;
 import lombok.extern.slf4j.Slf4j;
 
 @Slf4j
@@ -511,7 +510,7 @@ public class TemplateController extends BaseController {
 
     @GetMapping(value = "/{templateId}/module/{moduleId}/create-layout")
     public void createLayoutForModuleId(HttpServletRequest request, HttpServletResponse response,
-            @PathVariable("templateId") Long templateId, @NotNull @PathVariable Long moduleId) throws IOException {
+            @PathVariable("templateId") Long templateId,  @PathVariable Long moduleId) throws IOException {
         if (!isTemplateExist(templateId)) {
             throw new RuntimeException();
         }
@@ -530,8 +529,8 @@ public class TemplateController extends BaseController {
 
     @GetMapping(value = "/{templateId}/module/{moduleId}/layout/{layoutId}")
     public ModelAndView getLayoutById(HttpServletRequest request, HttpServletResponse response,
-            @NotNull @PathVariable("templateId") Long templateId, @NotNull @PathVariable("moduleId") Long moduleId,
-            @NotNull @PathVariable("layoutId") Long layoutId) throws Exception {
+             @PathVariable("templateId") Long templateId,  @PathVariable("moduleId") Long moduleId,
+             @PathVariable("layoutId") Long layoutId) throws Exception {
         if (!isTemplateExist(templateId)) {
             throw new RuntimeException();
         }
@@ -560,7 +559,7 @@ public class TemplateController extends BaseController {
 
     @GetMapping(value = "/{templateId}/module-links/{pageNum}")
     public ModelAndView getLinkModulesForFirstPage(HttpServletRequest request, HttpServletResponse response,
-            @NotNull @PathVariable("templateId") Long templateId, @NotNull @PathVariable("pageNum") int pageNum)
+             @PathVariable("templateId") Long templateId,  @PathVariable("pageNum") int pageNum)
             throws Exception {
         if (!isTemplateExist(templateId)) {
             throw new RuntimeException();
@@ -591,7 +590,7 @@ public class TemplateController extends BaseController {
 
     @PostMapping(value = "/{templateId}/module-links/{pageNum}")
     public ModelAndView getLinkModulesByPageNumber(HttpServletRequest request, HttpServletResponse response,
-            @NotNull @PathVariable("templateId") Long templateId, @NotNull @PathVariable("pageNum") int pageNum) {
+             @PathVariable("templateId") Long templateId,  @PathVariable("pageNum") int pageNum) {
         if (!isTemplateExist(templateId)) {
             throw new RuntimeException();
         }
@@ -685,7 +684,7 @@ public class TemplateController extends BaseController {
 
     @GetMapping(value = "/{templateId}/customize-module-card/{moduleId}")
     public ModelAndView getCustomizeModuleCardView(@PathVariable("templateId") Long templateId,
-            @NotNull @PathVariable("moduleId") Long moduleId) {
+             @PathVariable("moduleId") Long moduleId) {
         log.info("Fetching module card details for module id : {} in template id : {} ", moduleId, templateId);
         ModelAndView modelAndView = new ModelAndView(CUSTOMISE_MODULE_CARD);
 
