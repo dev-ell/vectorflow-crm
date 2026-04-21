@@ -40,13 +40,13 @@
                 </tr>
               </thead>
               <tbody>
-                <#list assignmentRules as assignmentRule>
-                  <tr data-assignment-rule-id = ${assignmentRule.id?c} class="mainRow drag-fields-list">
+                <#list assignmentRules![] as assignmentRule>
+                  <tr data-assignment-rule-id = ${(assignmentRule.id!0)?c} class="mainRow drag-fields-list">
                     <td class="srno ">
                       <div class="srinner">${assignmentRule.position?c}</div>
                     </td>
                     <td class="layout-name"><span class="tdname"><a class="search-field-name" href="#">${assignmentRule.label}</a></span></td>
-                    <td class="shared-to"><span>${getDisplayNameForAssignmentTechnique(assignmentRule.primaryAssignmentTechnique.name)}</span></td>
+                    <td class="shared-to"><span>${getDisplayNameForAssignmentTechnique((assignmentRule.primaryAssignmentTechnique.name)!"")}</span></td>
                     <td class="modified zc-nameimg">
                       <div class="leadiner">
                         <figure class="navybluedate">
@@ -1157,7 +1157,7 @@
 </div>
    </main>
       <script>
-        var selectedModuleId = ${selectedModuleId?c};
+        var selectedModuleId = ${(selectedModuleId!0)?c};
       </script>
    </@mainFrame>
 
@@ -1179,6 +1179,7 @@
     <#if name=="load_balancing">
         <#return "Load Balancing">
     </#if>
+    <#return name>
 </#function>
 
 <script>

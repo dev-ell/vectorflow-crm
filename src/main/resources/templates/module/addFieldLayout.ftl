@@ -10,10 +10,10 @@
                      <a href="<#if url?starts_with('/settings')>/settings/module/${selectedModuleId?c}/layouts<#elseif url?starts_with('/templates')>/templates/${templateId?c}/modules</#if>" class="backbtn"><i
                         class="zc-icon-22"></i></a>
                      <h2 id='layout-label'>
-                        ${pageLayoutData.layout.label}
+                        ${(pageLayoutData.layout.label)!"Standard Layout"}
                      </h2>
                      <span class="zc-defaulttag">
-                     ${selectedModuleLabel}
+                     ${selectedModuleLabel!"Module"}
                      </span>
                      <#if !url?starts_with('/templates')>
                      <div class="vectortooltiphover">
@@ -289,7 +289,7 @@
             </div>
          </div>
          <div class="zc-btn-group d-flex align-items-center">
-            <a href="/settings/module/${selectedModuleId?c}/layouts" class="zc-btn zc-btn-border cancel-btn">Cancel</a>
+            <a href="/settings/module/${(selectedModuleId!0)?c}/layouts" class="zc-btn zc-btn-border cancel-btn">Cancel</a>
             <button type="submit" class="zc-btn zc-btn-primary save-btn"> Save</button>
             <#--  <button type="submit" class="zc-btn zc-btn-primary save-btn <#if userDetails.authorities?seq_contains('module_customization_edit')><#else>disabled</#if>"> Save</button>  -->
          </div>
@@ -775,7 +775,7 @@
 </#if>
 </#function>
 <script>
-   var selectedModuleId = ${selectedModuleId?c};
+   var selectedModuleId = ${(selectedModuleId!0)?c};
    var selectedLayoutId = ${selectedLayoutId?c};
    var templateId = ${(templateId!orgId)?c};
    var isTemplateLayout = ${isTemplateLayout?c};
