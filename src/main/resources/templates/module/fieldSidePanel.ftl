@@ -27,11 +27,11 @@
    </div>
    <!-- <div class="vectoritenwrap"></div> -->
    <div class=" itemwrap maccordion-card">
-      <a href="javascript:void(0);" class="headingitem maccordion-title"><span>Unused Field (<span id="unused-field-count">${pageLayoutData.unsedFields?size}</span>)</span><i class="zc-icon-55"></i></a>
+      <a href="javascript:void(0);" class="headingitem maccordion-title"><span>Unused Field (<span id="unused-field-count">${(pageLayoutData.unsedFields![])?size}</span>)</span><i class="zc-icon-55"></i></a>
 
       <div class="contentitem maccordion-panel horizental-scroll">
          <ul id="unused-field-list">
-            <#list pageLayoutData.unsedFields as field>
+            <#list pageLayoutData.unsedFields![] as field>
                <li class="vector-item fullwidth  unused-field-item">
                   <a href="javascript:void(0);">
                      <i class="${getFieldIconClass(field.fieldConf.type)}"></i>
@@ -80,12 +80,12 @@
    </div>
 
    <div class=" itemwrap maccordion-card">
-      <#if pageLayoutData.searchableFields?has_content>
-      <a href="javascript:void(0);" class="headingitem maccordion-title"><span>Searchable Fields (<span id="searchable-field-count">${pageLayoutData.searchableFields?size}</span>)</span><i class="zc-icon-55"></i></a>
+      <#if (pageLayoutData.searchableFields?has_content)!false>
+      <a href="javascript:void(0);" class="headingitem maccordion-title"><span>Searchable Fields (<span id="searchable-field-count">${(pageLayoutData.searchableFields![])?size}</span>)</span><i class="zc-icon-55"></i></a>
 
       <div class="contentitem maccordion-panel horizental-scroll">
          <ul id="searchable-field-list">
-            <#list pageLayoutData.searchableFields as field>
+            <#list pageLayoutData.searchableFields![] as field>
                <li class="vector-item fullwidth  unused-field-item">
                   <a href="javascript:void(0);">
                      <i class="${getFieldIconClass(field.fieldConf.type)}"></i>

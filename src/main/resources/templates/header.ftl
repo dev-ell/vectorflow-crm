@@ -14,7 +14,7 @@
                   fill="#0F1425" fill-opacity="0.44" />
             </svg>
          </div>
-         <div class="nav-main-title"> <a href="/" class="logo"><img src="/images/zc-logo.svg" alt=""></a>
+         <div class="nav-main-title"> <a href="/" class="logo"><img src="/images/vector-log.png" alt=""></a>
          </div>
       </div>
       <div class="top-nav-right float-right">

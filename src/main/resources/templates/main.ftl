@@ -39,7 +39,7 @@
       <#-- <meta name="_csrf" content="${_csrf.token}"/> -->
       <#-- TODO - Abhinav remove this, its just for testing -->
       <#--  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">  -->
-      <title>Suncrm ${title}</title>
+      <title>VECTOR ${title}</title>
       <script src="/js/core/jquery-1.11.1.min.js"> </script>
       <script src="/js/core/jquery.csv.min.js"> </script>
       <#--  <script src="/js/crm/templates.js"></script>  -->
