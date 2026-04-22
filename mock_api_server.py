@@ -239,6 +239,28 @@ MOCK_DOCUMENTS = [
     }
 ]
 
+MOCK_WORKFLOWS = [
+    {
+        "id": 1,
+        "name": "Lead Qualification Bot",
+        "moduleName": "Leads",
+        "channel_detail_id": 1,
+        "organization_id": 1,
+        "channel_type": "BOT",
+        "is_deleted": False,
+        "is_active": True,
+        "description": "Qualifies new leads automatically",
+        "createdBy": "Admin",
+        "updatedBy": "Admin",
+        "created_at": int(datetime.now().timestamp() * 1000),
+        "updatedAt": int(datetime.now().timestamp() * 1000),
+        "is_anchor": True,
+        "test_mode_enabled": False,
+        "publish_workflow": True,
+        "use_workflow": True
+    }
+]
+
 # --- Endpoints ---
 
 @app.get("/api/v1/orgs/{orgId}/metadata")
@@ -352,6 +374,54 @@ async def get_lead_by_id(moduleId: int, documentId: str):
         # Fallback to avoid breaking UI if testing with random IDs
         return MOCK_DOCUMENTS[0] if MOCK_DOCUMENTS else {"error": "Not Found"}
     return doc
+
+@app.get("/api/v1/workflow/bot")
+async def get_workflows_by_org(organisationId: str):
+    return {
+        "statusCode": 200,
+        "status": "SUCCESS",
+        "timestamp": int(datetime.now().timestamp() * 1000),
+        "result": {"bots": MOCK_WORKFLOWS}
+    }
+
+@app.get("/api/v1/workflow/bot/{pipelineId}")
+async def get_workflow_by_id(pipelineId: int, organisationId: str):
+    wf = next((w for w in MOCK_WORKFLOWS if w["id"] == pipelineId), None)
+    return {
+        "statusCode": 200,
+        "status": "SUCCESS",
+        "timestamp": int(datetime.now().timestamp() * 1000),
+        "result": wf or MOCK_WORKFLOWS[0]
+    }
+
+@app.post("/api/v1/workflow/bot/new")
+async def create_workflow(workflow: Dict[Any, Any]):
+    new_wf = workflow.copy()
+    new_wf["id"] = len(MOCK_WORKFLOWS) + 1
+    MOCK_WORKFLOWS.append(new_wf)
+    return new_wf
+
+@app.put("/api/v1/workflow/bot")
+async def update_workflow(workflow: Dict[Any, Any]):
+    return {
+        "statusCode": 200,
+        "status": "SUCCESS",
+        "timestamp": int(datetime.now().timestamp() * 1000),
+        "result": workflow
+    }
+
+@app.get("/api/v1/workflow/bot/node/{pipelineId}")
+async def get_workflow_nodes(pipelineId: int, organizationId: str, startDate: str, endDate: str):
+    return {
+        "statusCode": 200,
+        "status": "SUCCESS",
+        "timestamp": int(datetime.now().timestamp() * 1000),
+        "result": []
+    }
+
+@app.get("/api/v1/workflow/state/{stateId}/transitions")
+async def get_transitions(stateId: int, organizationId: str, moduleId: int, docId: str):
+    return []
 
 if __name__ == "__main__":
     uvicorn.run(app, host="0.0.0.0", port=8000)

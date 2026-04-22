@@ -2,17 +2,21 @@ package com.vector.ui.commons.rest;
 
 import java.time.Instant;
 
+import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
+import lombok.NoArgsConstructor;
 
 @Data
 @Builder
+@NoArgsConstructor
+@AllArgsConstructor
 public class ApiResponse {
 
-    private int statusCode;
+    private Integer statusCode;
 
     @Builder.Default
-    private long timestamp = Instant.now().toEpochMilli();
+    private Long timestamp = Instant.now().toEpochMilli();
 
     private Object status;
 
